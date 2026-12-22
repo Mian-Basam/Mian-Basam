@@ -6,6 +6,7 @@
 
 **Project Management · Agile & Scrum · Full-stack · DevOps · AI tooling**
 
+[![Live projects](https://img.shields.io/badge/Live_projects-6_online-16A34A?style=for-the-badge&logo=rocket&logoColor=white)](#-live-projects)
 [![Blog](https://img.shields.io/badge/Blog-mian--basam.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://mian-basam.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mian-basam-ahmad-68b997147/)
 [![Online CV](https://img.shields.io/badge/Online_CV-View-0EA5E9?style=for-the-badge&logo=readthedocs&logoColor=white)](https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/)
@@ -19,6 +20,27 @@ I am a **Software Engineer and Technical Team Lead at Educative**, where I manag
 
 My engineering work spans web platforms, AI-powered content tools and the infrastructure behind them, including content pipelines, internal automation, CI/CD and observability. Prior to Educative, I spent five years as a university lecturer at PUCIT, FAST and UMT, teaching Data Structures, OOP, Databases, Web Development, Machine Learning, AI and Data Science.
 
+## 🌐 Live projects
+
+Everything here is online now. Open it in your browser, with nothing to install.
+
+| Project | What it is | Live URL | Code |
+|---|---|---|---|
+| **LinkedIn & Resume Optimizer** | Improve a LinkedIn profile or resume with 14 editable prompts and the AI provider of your choice (bring your own API key) | [mian-basam.github.io/career-optimizer](https://mian-basam.github.io/career-optimizer/) | [Repo](https://github.com/Mian-Basam/career-optimizer) |
+| **Image Text Tool** | Add richly styled text to any image, including Urdu and Arabic fonts. Images never leave your browser | [mian-basam.github.io/image-text-tool](https://mian-basam.github.io/image-text-tool/) | [Repo](https://github.com/Mian-Basam/image-text-tool) |
+| **Technical blog** | Step-by-step tutorials on AI, Python, React, Docker and machine learning | [mian-basam.github.io](https://mian-basam.github.io/) | [Repo](https://github.com/Mian-Basam/Mian-Basam.github.io) |
+| **Rethinking Business Processes in the Age of AI** | Guest talk for Business Process Management students, as an interactive slide deck | [mian-basam.github.io/rethinking-business-processes-ai](https://mian-basam.github.io/rethinking-business-processes-ai/) | [Repo](https://github.com/Mian-Basam/rethinking-business-processes-ai) |
+| **Coding Best Practice** | Interactive presentation on standards, naming, structure, workflow and debugging | [mian-basam.github.io/coding-best-practice](https://mian-basam.github.io/coding-best-practice/) | [Repo](https://github.com/Mian-Basam/coding-best-practice) |
+| **Online CV** | My experience, education and skills on one responsive page | [mian-basam.github.io/Online-CV](https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/) | [Repo](https://github.com/Mian-Basam/Online-CV-using-html-css-and-node-sever) |
+
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/image-text-tool/"><img src="https://mian-basam.github.io/image-text-tool/assets/screenshot.png" alt="Image Text Tool editor" width="100%"></a><br><sub><b>Image Text Tool</b></sub></td>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/rethinking-business-processes-ai/"><img src="https://mian-basam.github.io/rethinking-business-processes-ai/screenshots/01-cover.png" alt="Title slide: Rethinking Business Processes in the Age of AI" width="100%"></a><br><sub><b>AI and business processes talk</b></sub></td>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/coding-best-practice/"><img src="https://mian-basam.github.io/coding-best-practice/screenshots/01-cover.png" alt="Title slide: Coding best practice" width="100%"></a><br><sub><b>Coding best practice talk</b></sub></td>
+  </tr>
+</table>
+
 ## 🔭 What I work on
 
 | Area | Focus |
@@ -27,36 +49,6 @@ My engineering work spans web platforms, AI-powered content tools and the infras
 | **DevOps & cloud** | Docker, Kubernetes, Ansible, Jenkins, GitHub Actions, Prometheus/Grafana |
 | **AI tooling** | LLM pipelines that generate and review courses, blogs and practice questions |
 | **Automation** | Playwright checks and Bash/Python tools that save teams hours of manual work |
-
-## 🧭 Leadership: Project Manager | Technical Team Lead
-
-I lead a cross-functional technical team of 3–5 members in the **Project Vertical**, owning project execution, sprint planning, technical problem-solving, team development and process improvement.
-
-| Area | What I do |
-|---|---|
-| **Team leadership** | Delegate responsibilities, monitor individual and team performance, and keep work aligned with project goals and deadlines |
-| **Planning & delivery** | Build project plans, define milestones, prioritize tasks, track progress and deliver on time |
-| **Agile & sprints** | Plan sprints, facilitate sprint planning and retrospectives, and monitor progress through each cycle |
-| **Technical leadership** | Give hands-on help with complex problems, review implementations and clear development blockers |
-| **Debugging & root cause analysis** | Investigate issues, find root causes and guide the team to effective fixes |
-| **Mentorship** | Identify skill gaps, set growth plans and coach team members technically and professionally |
-| **Performance evaluation** | Assess contributions, quality and productivity, and give constructive feedback |
-| **Process improvement** | Analyze sprint outcomes, remove recurring bottlenecks and improve team efficiency |
-| **Reporting** | Sprint reports, progress updates, performance summaries, blocker reports and operational docs for stakeholders |
-| **Stakeholders & risk** | Communicate status, manage dependencies and priorities, escalate critical blockers and coordinate solutions |
-| **Quality assurance** | Review and validate deliverables against requirements and technical standards |
-
-**Core focus:** Technical Project Management · Agile & Scrum · Sprint Planning · Team Leadership · Technical Mentorship · Project Delivery · Root Cause Analysis · Performance Management · Continuous Improvement
-
-## ✍️ Latest writing
-
-I write practical, code-first tutorials on my blog: **[mian-basam.github.io](https://mian-basam.github.io)**
-
-- [Building an AI Assistant Using Python and FastAPI](https://mian-basam.github.io/blog/building-an-ai-assistant-with-python-and-fastapi/)
-- [React 19: Understanding Actions and useActionState](https://mian-basam.github.io/blog/react-19-actions-and-useactionstate/)
-- [Docker Compose Explained With Practical Examples](https://mian-basam.github.io/blog/docker-compose-explained-with-practical-examples/)
-- [Building an AI Application Using CrewAI](https://mian-basam.github.io/blog/building-an-ai-application-using-crewai/)
-- [REST API Development With FastAPI](https://mian-basam.github.io/blog/rest-api-development-with-fastapi/)
 
 ## 🚀 Featured projects
 
@@ -86,6 +78,59 @@ I write practical, code-first tutorials on my blog: **[mian-basam.github.io](htt
 | [Zing It](https://github.com/Mian-Basam/zing-it-django-music-playlist) | Multi-page music playlist app with template inheritance, dynamic routes and Docker | Django · Python |
 | [OpenCV Image Processing Lab](https://github.com/Mian-Basam/OpenCV-Image-Processing) | 12-task hands-on computer vision lab with worked solutions | Python · OpenCV · Jupyter |
 
+### React & Node.js
+
+| Project | What it does | Stack |
+|---|---|---|
+| [FocusFlow](https://github.com/Mian-Basam/focusflow-react-kanban-task-manager) | Kanban task manager with drag and drop, instant search and saved tasks | React 19 · Vite |
+| [Team Workspace Dashboard](https://github.com/Mian-Basam/react-team-workspace-dashboard) | Project dashboard with Admin, Manager and Member roles | React 19 · Context API |
+| [Smart Note Editor](https://github.com/Mian-Basam/smart-note-editor-react) | Notion-style editor with slash commands and auto-save | React 19 · Vite |
+| [Interview Quiz Dashboard](https://github.com/Mian-Basam/react-interview-quiz-dashboard) | Timed React and JavaScript quiz with filters and scoring | React 19 · Custom hooks |
+| [Scalable Node.js API](https://github.com/Mian-Basam/scalable-node-express-mongodb-api) | Layered REST API boilerplate with centralized error handling | Express 5 · MongoDB · Mongoose |
+
+## ✍️ Writing
+
+I write practical, code-first tutorials on my blog: **[mian-basam.github.io](https://mian-basam.github.io)**
+
+**Series:** [Text Classification and Bayesian Networks, Made Simple](https://mian-basam.github.io/series/text-classification-bayesian-networks/), 13 beginner-friendly parts with every number worked out by hand and checked in Python
+
+**Tutorials**
+
+- [Building an AI Assistant Using Python and FastAPI](https://mian-basam.github.io/blog/building-an-ai-assistant-with-python-and-fastapi/)
+- [React 19: Understanding Actions and useActionState](https://mian-basam.github.io/blog/react-19-actions-and-useactionstate/)
+- [Docker Compose Explained With Practical Examples](https://mian-basam.github.io/blog/docker-compose-explained-with-practical-examples/)
+- [Building an AI Application Using CrewAI](https://mian-basam.github.io/blog/building-an-ai-application-using-crewai/)
+- [REST API Development With FastAPI](https://mian-basam.github.io/blog/rest-api-development-with-fastapi/)
+
+## 🧭 Leadership
+
+I lead a cross-functional team of 3–5 engineers in Educative's **Project Vertical**, as both Project Manager and Technical Team Lead.
+
+- **Delivery:** plan projects and sprints, set milestones and priorities, and keep work on schedule
+- **Technical direction:** review implementations, find root causes and clear blockers
+- **People:** mentor engineers, set growth plans and give constructive feedback
+- **Process:** run retrospectives, remove recurring bottlenecks and keep stakeholders informed
+
+<details>
+<summary><b>Full list of responsibilities</b></summary>
+<br>
+
+| Area | What I do |
+|---|---|
+| **Team leadership** | Delegate responsibilities, monitor individual and team performance, and keep work aligned with project goals and deadlines |
+| **Planning & delivery** | Build project plans, define milestones, prioritize tasks, track progress and deliver on time |
+| **Agile & sprints** | Plan sprints, facilitate sprint planning and retrospectives, and monitor progress through each cycle |
+| **Technical leadership** | Give hands-on help with complex problems, review implementations and clear development blockers |
+| **Debugging & root cause analysis** | Investigate issues, find root causes and guide the team to effective fixes |
+| **Mentorship** | Identify skill gaps, set growth plans and coach team members technically and professionally |
+| **Performance evaluation** | Assess contributions, quality and productivity, and give constructive feedback |
+| **Process improvement** | Analyze sprint outcomes, remove recurring bottlenecks and improve team efficiency |
+| **Reporting** | Sprint reports, progress updates, performance summaries, blocker reports and operational docs for stakeholders |
+| **Stakeholders & risk** | Communicate status, manage dependencies and priorities, escalate critical blockers and coordinate solutions |
+| **Quality assurance** | Review and validate deliverables against requirements and technical standards |
+
+</details>
+
 ## 🛠️ Tech stack
 
 **Languages:** ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
@@ -103,12 +148,11 @@ I write practical, code-first tutorials on my blog: **[mian-basam.github.io](htt
 - Software Engineer and Project Manager / Technical Team Lead (Project Vertical) at Educative (2021–present): lead a 3–5 person team, run sprints and Scrum, mentor engineers and drive automation · SolutionInn (2016–2017)
 - Lecturer & Lab Instructor at PUCIT, FAST and UMT (2016–2021)
 
-## 📊 GitHub stats
+## 📊 Most used languages
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mian-Basam&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mian-Basam&layout=compact&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mian-Basam&layout=compact&hide_border=true&hide=jupyter%20notebook" alt="Top languages" />
 
 </div>
 
@@ -116,6 +160,6 @@ I write practical, code-first tutorials on my blog: **[mian-basam.github.io](htt
 
 <div align="center">
 
-<sub>Open to freelance technical writing: tutorials, docs and developer blog posts.</sub>
+**Open to freelance technical writing:** tutorials, docs and developer blog posts. [Email me](mailto:mbasamahmad@gmail.com)
 
 </div>
