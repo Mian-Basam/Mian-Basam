@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="AI Learning Series: 20 interactive machine learning lessons">
+  <defs>
+    <radialGradient id="g" cx="0.7" cy="0" r="1"><stop offset="0" stop-color="#1c5a48"/><stop offset="1" stop-color="#0f3329"/></radialGradient>
+    <clipPath id="c"><rect x="640" y="50" width="510" height="300" rx="16"/></clipPath>
+  </defs>
+  <rect width="1200" height="400" fill="url(#g)"/>
+  <path d="M40 0V400M80 0V400M120 0V400M160 0V400M200 0V400M240 0V400M280 0V400M320 0V400M360 0V400M400 0V400M440 0V400M480 0V400M520 0V400M560 0V400M600 0V400M640 0V400M680 0V400M720 0V400M760 0V400M800 0V400M840 0V400M880 0V400M920 0V400M960 0V400M1000 0V400M1040 0V400M1080 0V400M1120 0V400M1160 0V400M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200M0 280H1200M0 320H1200M0 360H1200" stroke="#ffffff" stroke-opacity="0.05"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#ffffff" font-size="76">
+    <text x="60" y="150">AI Learning</text>
+    <text x="60" y="232">Series</text>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26">
+    <text x="62" y="292" fill="#d5e8e0">Machine learning from the ground up</text>
+    <text x="62" y="334" fill="#fbbf45" font-weight="600">20 interactive lessons for beginners</text>
+  </g>
+  <rect x="640" y="50" width="510" height="300" rx="16" fill="#0b2a21" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.2"/>
+  <g clip-path="url(#c)">
+    <path d="M690 292V295M760 248V263M820 262V235M895 186V201M965 198V169M1040 122V134M1115 112V100" stroke="#f3b9a5" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M640 318L1150 83" stroke="#fbbf45" stroke-width="5"/>
+    <g fill="#ffffff"><circle cx="690" cy="292" r="9"/><circle cx="760" cy="248" r="9"/><circle cx="820" cy="262" r="9"/><circle cx="895" cy="186" r="9"/><circle cx="965" cy="198" r="9"/><circle cx="1040" cy="122" r="9"/><circle cx="1115" cy="112" r="9"/></g>
+  </g>
+</svg>
