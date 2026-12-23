@@ -2,15 +2,52 @@
 
 **Software Engineer and Technical Team Lead at [Educative](https://www.educative.io)**
 
-I build web tools, AI applications and the pipelines that ship them. I lead a team of 3–5 engineers in Educative's Project Vertical, where I own sprint planning, delivery and mentoring. Before that, I taught computer science at PUCIT, FAST and UMT for five years.
+Software engineer and team lead with 10 years of experience across product engineering, technical leadership and computer science education. I design and deliver AI applications, full-stack web products and the CI/CD and observability systems behind them.
+
+At Educative, I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously lectured in computer science at PUCIT, FAST and UMT.
 
 **[Online CV](https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/)**  ·  **[Blog](https://mian-basam.github.io/)**  ·  **[LinkedIn](https://www.linkedin.com/in/mian-basam-ahmad-68b997147/)**  ·  **[Email](mailto:mbasamahmad@gmail.com)**
+
+## Live tools
+
+Production-ready tools, designed and built end to end. Each one runs in the browser, with no installation or sign-up.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mian-basam.github.io/cvcraft-resume-builder/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/cvcraft.png" alt="CVCraft resume editor with a live preview" width="100%"></a>
+      <h3><a href="https://mian-basam.github.io/cvcraft-resume-builder/">CVCraft</a></h3>
+      <p>Resume and cover letter builder with 107 templates, 10 color themes, on-page editing and PDF export.</p>
+      <p><a href="https://mian-basam.github.io/cvcraft-resume-builder/">Open live tool</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mian-basam.github.io/PDF_Editor/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/pdf-editor.png" alt="PDF Editor with editable text and a highlight" width="100%"></a>
+      <h3><a href="https://mian-basam.github.io/PDF_Editor/">PDF Editor</a></h3>
+      <p>Edit text, annotate, sign, merge and reorder PDF pages. Processing is local, so files never leave the device.</p>
+      <p><a href="https://mian-basam.github.io/PDF_Editor/">Open live tool</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mian-basam.github.io/career-optimizer/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/resume-optimizer.png" alt="LinkedIn and Resume Optimizer" width="100%"></a>
+      <h3><a href="https://mian-basam.github.io/career-optimizer/">LinkedIn & Resume Optimizer</a></h3>
+      <p>AI-assisted profile and resume improvement with 14 editable prompts. Works with your preferred AI provider and API key.</p>
+      <p><a href="https://mian-basam.github.io/career-optimizer/">Open live tool</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mian-basam.github.io/image-text-tool/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/image-text-tool.png" alt="Image Text Tool with styled text on a banner" width="100%"></a>
+      <h3><a href="https://mian-basam.github.io/image-text-tool/">Image Text Tool</a></h3>
+      <p>Rich text styling for images, with Urdu and Arabic support. Images are processed entirely in the browser.</p>
+      <p><a href="https://mian-basam.github.io/image-text-tool/">Open live tool</a></p>
+    </td>
+  </tr>
+</table>
 
 ## AI Learning Series
 
 <a href="https://mian-basam.github.io/ai-learning-series/"><img src="assets/ai-learning-series.svg" alt="AI Learning Series: 20 interactive machine learning lessons for beginners" width="100%"></a>
 
-A free course that teaches machine learning from the ground up. Each lesson has demos you can change, an example worked out by hand, the same example in Python, and a quiz. No programming or statistics needed. **[Start learning](https://mian-basam.github.io/ai-learning-series/)**
+A structured, 20-lesson introduction to machine learning, drawing on my years of university teaching. Each lesson combines interactive demonstrations, a worked example, a Python implementation and an assessment quiz. No prior programming or statistics is required. **[Start learning](https://mian-basam.github.io/ai-learning-series/)**
 
 | Topic | Lessons |
 |---|---|
@@ -20,44 +57,9 @@ A free course that teaches machine learning from the ground up. Each lesson has 
 | **Working with text** | [Bag of words](https://mian-basam.github.io/ai-learning-series/13-bag-of-words-and-n-grams/) · [TF-IDF](https://mian-basam.github.io/ai-learning-series/14-tf-idf/) · [Naive Bayes](https://mian-basam.github.io/ai-learning-series/15-naive-bayes/) · [Multinomial naive Bayes](https://mian-basam.github.io/ai-learning-series/16-multinomial-naive-bayes/) |
 | **Going further** | [PCA and feature selection](https://mian-basam.github.io/ai-learning-series/17-pca-and-feature-selection/) · [Neural networks](https://mian-basam.github.io/ai-learning-series/18-neural-networks/) · [Images](https://mian-basam.github.io/ai-learning-series/19-images-and-machine-learning/) |
 
-## Live tools
-
-These run in your browser, with nothing to install and no account to create.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://mian-basam.github.io/cvcraft-resume-builder/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/cvcraft.png" alt="CVCraft resume editor with a live preview" width="100%"></a>
-      <h3><a href="https://mian-basam.github.io/cvcraft-resume-builder/">CVCraft</a></h3>
-      <p>Build a resume or cover letter from 107 templates in 10 color themes. Click the page to edit it, then save a PDF.</p>
-      <p><a href="https://mian-basam.github.io/cvcraft-resume-builder/">Open live tool</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://mian-basam.github.io/PDF_Editor/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/pdf-editor.png" alt="PDF Editor with editable text and a highlight" width="100%"></a>
-      <h3><a href="https://mian-basam.github.io/PDF_Editor/">PDF Editor</a></h3>
-      <p>Edit the text in a PDF, highlight, sign, merge and reorder pages. Your files stay on your device.</p>
-      <p><a href="https://mian-basam.github.io/PDF_Editor/">Open live tool</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://mian-basam.github.io/career-optimizer/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/resume-optimizer.png" alt="LinkedIn and Resume Optimizer" width="100%"></a>
-      <h3><a href="https://mian-basam.github.io/career-optimizer/">LinkedIn & Resume Optimizer</a></h3>
-      <p>Improve your profile or resume with 14 editable prompts and the AI provider you choose. You bring your own API key.</p>
-      <p><a href="https://mian-basam.github.io/career-optimizer/">Open live tool</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://mian-basam.github.io/image-text-tool/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/image-text-tool.png" alt="Image Text Tool with styled text on a banner" width="100%"></a>
-      <h3><a href="https://mian-basam.github.io/image-text-tool/">Image Text Tool</a></h3>
-      <p>Put richly styled text on any image, including Urdu and Arabic. Your images never leave the browser.</p>
-      <p><a href="https://mian-basam.github.io/image-text-tool/">Open live tool</a></p>
-    </td>
-  </tr>
-</table>
-
 ## Tech talks
 
-Interactive presentations with diagrams, exercises and live demos. **[See all talks](https://mian-basam.github.io/tech-talks/)**
+Interactive presentations on AI, software delivery and engineering practice, with diagrams, exercises and live demonstrations. **[See all talks](https://mian-basam.github.io/tech-talks/)**
 
 <table>
   <tr>
@@ -79,10 +81,12 @@ Interactive presentations with diagrams, exercises and live demos. **[See all ta
 
 ## Selected projects
 
+Open-source work in applied AI, DevOps and web engineering.
+
 | Project | What it does |
 |---|---|
-| **[AI Deep Research Agent](https://github.com/Mian-Basam/ai-deep-research-agent)** | Searches the web, follows new leads and writes a report that lists its sources. Web interface and command line<br><sub>Next.js · TypeScript · OpenAI / DeepSeek · Firecrawl</sub> |
-| **[Interview Guide Generator](https://github.com/Mian-Basam/interview-guide-generator)** | Multi-agent app that turns a company name into an interview prep pack, with source-backed research and human review<br><sub>Next.js · TypeScript · Claude / OpenAI / Gemini</sub> |
+| **[AI Deep Research Agent](https://github.com/Mian-Basam/ai-deep-research-agent)** | Autonomous research agent that explores the web recursively and produces a fully sourced report, through a web interface or CLI<br><sub>Next.js · TypeScript · OpenAI / DeepSeek · Firecrawl</sub> |
+| **[Interview Guide Generator](https://github.com/Mian-Basam/interview-guide-generator)** | Multi-agent system that generates company-specific interview guides, with source-backed research and human review<br><sub>Next.js · TypeScript · Claude / OpenAI / Gemini</sub> |
 | **[MediaShelf](https://github.com/Mian-Basam/mediashelf-cloudinary-file-manager)** | Self-hosted Cloudinary file manager with signed uploads, instant search and AI background editing<br><sub>Next.js · TypeScript · Cloudinary</sub> |
 | **[PayFlow CI/CD Pipeline](https://github.com/Mian-Basam/payflow-devops-pipeline)** | End-to-end pipeline with Trivy scanning, canary deploys and automatic rollback<br><sub>Jenkins · TeamCity · GitHub Actions · Kubernetes</sub> |
 | **[Observability Stack](https://github.com/Mian-Basam/observability-stack)** | Metrics, logs and alerting with chaos endpoints, alert unit tests and runbooks<br><sub>Prometheus · Grafana · Loki · Alertmanager · Zabbix</sub> |
@@ -135,7 +139,7 @@ Interactive presentations with diagrams, exercises and live demos. **[See all ta
 
 ## Writing
 
-Practical, code-first tutorials on **[my blog](https://mian-basam.github.io/)**, with [companion code](https://github.com/Mian-Basam/technical-blog-code).
+In-depth, code-first technical tutorials, published on **[my blog](https://mian-basam.github.io/)**, with [companion code](https://github.com/Mian-Basam/technical-blog-code).
 
 **Series:** [Text Classification and Bayesian Networks, Made Simple](https://mian-basam.github.io/series/text-classification-bayesian-networks/), 13 beginner-friendly parts with every number worked out by hand and checked in Python
 
@@ -186,4 +190,4 @@ Practical, code-first tutorials on **[my blog](https://mian-basam.github.io/)**,
 
 ---
 
-**Open to freelance technical writing:** tutorials, docs and developer blog posts. [Email me](mailto:mbasamahmad@gmail.com)
+**Available for freelance technical writing:** tutorials, documentation and developer content. [Get in touch](mailto:mbasamahmad@gmail.com)
