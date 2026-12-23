@@ -1,12 +1,13 @@
-# Mian Basam Ahmad
+<img src="assets/profile-banner.svg" alt="Mian Basam Ahmad, Software Engineer and Technical Team Lead" width="100%">
 
-**Software Engineer and Technical Team Lead at [Educative](https://www.educative.io)**
+<a href="https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/"><img src="https://img.shields.io/badge/Online_CV-14463A?style=for-the-badge" alt="Online CV"></a>
+<a href="https://mian-basam.github.io/"><img src="https://img.shields.io/badge/Blog-14463A?style=for-the-badge" alt="Blog"></a>
+<a href="https://www.linkedin.com/in/mian-basam-ahmad-68b997147/"><img src="https://img.shields.io/badge/LinkedIn-14463A?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:mbasamahmad@gmail.com"><img src="https://img.shields.io/badge/Email-14463A?style=for-the-badge" alt="Email"></a>
 
 I work across product engineering, technical leadership and computer science education. I design and deliver AI applications, full-stack web products and the CI/CD and observability systems behind them. I also analyze the architecture of existing applications, identify weaknesses and redesign them to improve performance, scalability and maintainability.
 
-At Educative, I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously lectured in computer science at PUCIT, FAST and UMT.
-
-**[Online CV](https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/)**  ·  **[Blog](https://mian-basam.github.io/)**  ·  **[LinkedIn](https://www.linkedin.com/in/mian-basam-ahmad-68b997147/)**  ·  **[Email](mailto:mbasamahmad@gmail.com)**
+At [Educative](https://www.educative.io), I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously lectured in computer science at PUCIT, FAST and UMT.
 
 ## Live tools
 
@@ -49,6 +50,10 @@ Production-ready tools, designed and built end to end. Each one runs in the brow
 
 A structured, 20-lesson introduction to machine learning, drawing on my years of university teaching. Each lesson combines interactive demonstrations, a worked example, a Python implementation and an assessment quiz. No prior programming or statistics is required. **[Start learning](https://mian-basam.github.io/ai-learning-series/)**
 
+<details>
+<summary><b>Browse all 20 lessons</b></summary>
+<br>
+
 | Topic | Lessons |
 |---|---|
 | **Foundations** | [What is machine learning?](https://mian-basam.github.io/ai-learning-series/00-what-is-machine-learning/) · [Supervised](https://mian-basam.github.io/ai-learning-series/01-supervised-machine-learning/) · [Unsupervised](https://mian-basam.github.io/ai-learning-series/02-unsupervised-machine-learning/) · [Model evaluation](https://mian-basam.github.io/ai-learning-series/03-model-evaluation/) |
@@ -57,40 +62,81 @@ A structured, 20-lesson introduction to machine learning, drawing on my years of
 | **Working with text** | [Bag of words](https://mian-basam.github.io/ai-learning-series/13-bag-of-words-and-n-grams/) · [TF-IDF](https://mian-basam.github.io/ai-learning-series/14-tf-idf/) · [Naive Bayes](https://mian-basam.github.io/ai-learning-series/15-naive-bayes/) · [Multinomial naive Bayes](https://mian-basam.github.io/ai-learning-series/16-multinomial-naive-bayes/) |
 | **Going further** | [PCA and feature selection](https://mian-basam.github.io/ai-learning-series/17-pca-and-feature-selection/) · [Neural networks](https://mian-basam.github.io/ai-learning-series/18-neural-networks/) · [Images](https://mian-basam.github.io/ai-learning-series/19-images-and-machine-learning/) |
 
+</details>
+
 ## Tech talks
 
 Interactive presentations on AI, software delivery and engineering practice, with diagrams, exercises and live demonstrations. **[See all talks](https://mian-basam.github.io/tech-talks/)**
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/ai/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/ai.png" alt="Title slide: AI, one algorithm at a time" width="100%"><br><b>AI, one algorithm at a time</b></a><br><sub>70 slides</sub></td>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/image-processing/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/image-processing.png" alt="Title slide: Image processing, step by step" width="100%"><br><b>Image processing, step by step</b></a><br><sub>45 slides</sub></td>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/machine-learning/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/machine-learning.png" alt="Title slide: Machine learning without the fear" width="100%"><br><b>Machine learning without the fear</b></a><br><sub>23 slides</sub></td>
-  </tr>
-  <tr>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/building-with-llms/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/building-with-llms.png" alt="Title slide: Building real apps with LLMs" width="100%"><br><b>Building real apps with LLMs</b></a><br><sub>23 slides</sub></td>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/docker-kubernetes/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/docker-kubernetes.png" alt="Title slide: Docker and Kubernetes" width="100%"><br><b>Docker and Kubernetes</b></a><br><sub>24 slides</sub></td>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/ci-cd/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/ci-cd.png" alt="Title slide: CI/CD: ship it safely" width="100%"><br><b>CI/CD: ship it safely</b></a><br><sub>24 slides</sub></td>
-  </tr>
-  <tr>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/agile-that-works/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/agile-that-works.png" alt="Title slide: Agile that actually works" width="100%"><br><b>Agile that actually works</b></a><br><sub>24 slides</sub></td>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/coding-best-practice/"><img src="https://mian-basam.github.io/coding-best-practice/screenshots/01-cover.png" alt="Title slide: Coding best practice" width="100%"><br><b>Coding best practice</b></a><br><sub>35 slides</sub></td>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/rethinking-business-processes-ai/"><img src="https://mian-basam.github.io/rethinking-business-processes-ai/screenshots/01-cover.png" alt="Title slide: Business processes in the age of AI" width="100%"><br><b>Business processes in the age of AI</b></a><br><sub>31 slides</sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/ai/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/ai.png" alt="Title slide: AI, one algorithm at a time" width="100%"><br><b>AI, one algorithm at a time</b></a><br><sub>70 slides</sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/image-processing/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/image-processing.png" alt="Title slide: Image processing, step by step" width="100%"><br><b>Image processing, step by step</b></a><br><sub>45 slides</sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/machine-learning/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/machine-learning.png" alt="Title slide: Machine learning without the fear" width="100%"><br><b>Machine learning without the fear</b></a><br><sub>23 slides</sub></td>
   </tr>
 </table>
+
+<details>
+<summary><b>More talks</b></summary>
+<br>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/building-with-llms/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/building-with-llms.png" alt="Title slide: Building real apps with LLMs" width="100%"><br><b>Building real apps with LLMs</b></a><br><sub>23 slides</sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/docker-kubernetes/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/docker-kubernetes.png" alt="Title slide: Docker and Kubernetes" width="100%"><br><b>Docker and Kubernetes</b></a><br><sub>24 slides</sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/ci-cd/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/ci-cd.png" alt="Title slide: CI/CD: ship it safely" width="100%"><br><b>CI/CD: ship it safely</b></a><br><sub>24 slides</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/agile-that-works/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/agile-that-works.png" alt="Title slide: Agile that actually works" width="100%"><br><b>Agile that actually works</b></a><br><sub>24 slides</sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/coding-best-practice/"><img src="https://mian-basam.github.io/coding-best-practice/screenshots/01-cover.png" alt="Title slide: Coding best practice" width="100%"><br><b>Coding best practice</b></a><br><sub>35 slides</sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/rethinking-business-processes-ai/"><img src="https://mian-basam.github.io/rethinking-business-processes-ai/screenshots/01-cover.png" alt="Title slide: Business processes in the age of AI" width="100%"><br><b>Business processes in the age of AI</b></a><br><sub>31 slides</sub></td>
+  </tr>
+</table>
+
+</details>
 
 ## Selected projects
 
 Open-source work in applied AI, DevOps and web engineering.
 
-| Project | What it does |
-|---|---|
-| **[AI Deep Research Agent](https://github.com/Mian-Basam/ai-deep-research-agent)** | Autonomous research agent that explores the web recursively and produces a fully sourced report, through a web interface or CLI<br><sub>Next.js · TypeScript · OpenAI / DeepSeek · Firecrawl</sub> |
-| **[Interview Guide Generator](https://github.com/Mian-Basam/interview-guide-generator)** | Multi-agent system that generates company-specific interview guides, with source-backed research and human review<br><sub>Next.js · TypeScript · Claude / OpenAI / Gemini</sub> |
-| **[MediaShelf](https://github.com/Mian-Basam/mediashelf-cloudinary-file-manager)** | Self-hosted Cloudinary file manager with signed uploads, instant search and AI background editing<br><sub>Next.js · TypeScript · Cloudinary</sub> |
-| **[PayFlow CI/CD Pipeline](https://github.com/Mian-Basam/payflow-devops-pipeline)** | End-to-end pipeline with Trivy scanning, canary deploys and automatic rollback<br><sub>Jenkins · TeamCity · GitHub Actions · Kubernetes</sub> |
-| **[Observability Stack](https://github.com/Mian-Basam/observability-stack)** | Metrics, logs and alerting with chaos endpoints, alert unit tests and runbooks<br><sub>Prometheus · Grafana · Loki · Alertmanager · Zabbix</sub> |
-| **[Launch Readiness Board](https://github.com/Mian-Basam/launch-readiness-board)** | Jira-style sprint board with WIP limits, optimistic updates and offline-first sync<br><sub>React 19 · Vite · TanStack Query</sub> |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/ai-deep-research-agent">AI Deep Research Agent</a></h3>
+      <p>Autonomous research agent that explores the web recursively and produces a fully sourced report, through a web interface or CLI.</p>
+      <p><sub>Next.js · TypeScript · OpenAI / DeepSeek · Firecrawl</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/interview-guide-generator">Interview Guide Generator</a></h3>
+      <p>Multi-agent system that generates company-specific interview guides, with source-backed research and human review.</p>
+      <p><sub>Next.js · TypeScript · Claude / OpenAI / Gemini</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/mediashelf-cloudinary-file-manager">MediaShelf</a></h3>
+      <p>Self-hosted Cloudinary file manager with signed uploads, instant search and AI background editing.</p>
+      <p><sub>Next.js · TypeScript · Cloudinary</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/payflow-devops-pipeline">PayFlow CI/CD Pipeline</a></h3>
+      <p>End-to-end pipeline with Trivy scanning, canary deploys and automatic rollback.</p>
+      <p><sub>Jenkins · TeamCity · GitHub Actions · Kubernetes</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/observability-stack">Observability Stack</a></h3>
+      <p>Metrics, logs and alerting with chaos endpoints, alert unit tests and runbooks.</p>
+      <p><sub>Prometheus · Grafana · Loki · Alertmanager · Zabbix</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/launch-readiness-board">Launch Readiness Board</a></h3>
+      <p>Jira-style sprint board with WIP limits, optimistic updates and offline-first sync.</p>
+      <p><sub>React 19 · Vite · TanStack Query</sub></p>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -184,10 +230,10 @@ In-depth, code-first technical tutorials, published on **[my blog](https://mian-
 
 | Area | Tools |
 |---|---|
-| **Languages** | TypeScript, JavaScript, Python, Bash, Kotlin |
-| **Web** | React, Next.js, Node.js, Express, Tailwind CSS, FastAPI, Flask, MongoDB, PostgreSQL |
-| **DevOps** | Docker, Kubernetes, Ansible, Jenkins, GitHub Actions, Prometheus, Grafana, Nginx |
-| **AI and automation** | OpenAI API, scikit-learn, OpenCV, Playwright |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-14463A?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-14463A?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-14463A?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-14463A?style=flat-square&logo=gnubash&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-14463A?style=flat-square&logo=kotlin&logoColor=white) |
+| **Web** | ![React](https://img.shields.io/badge/React-14463A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-14463A?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-14463A?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-14463A?style=flat-square&logo=express&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14463A?style=flat-square&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-14463A?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-14463A?style=flat-square&logo=flask&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-14463A?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14463A?style=flat-square&logo=postgresql&logoColor=white) |
+| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-14463A?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-14463A?style=flat-square&logo=kubernetes&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-14463A?style=flat-square&logo=ansible&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-14463A?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14463A?style=flat-square&logo=githubactions&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-14463A?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-14463A?style=flat-square&logo=grafana&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-14463A?style=flat-square&logo=nginx&logoColor=white) |
+| **AI and automation** | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-14463A?style=flat-square&logo=openai&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-14463A?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-14463A?style=flat-square&logo=opencv&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-14463A?style=flat-square&logo=playwright&logoColor=white) |
 
 ---
 
