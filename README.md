@@ -139,13 +139,13 @@ AI products and full-stack web applications, with source code.
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mian-Basam/Chat-bot-using-openAI">Flask GPT Chatbot</a></h3>
-      <p>Context-aware chatbot with saved conversation history.</p>
+      <p>Context-aware chatbot with private, saved history for each visitor.</p>
       <p><sub>Python · Flask · OpenAI · SQLite · Docker</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/OpenCV-Image-Processing">OpenCV Image Processing Lab</a></h3>
-      <p>Hands-on computer vision lab with 12 tasks and worked solutions.</p>
-      <p><sub>Python · OpenCV · Jupyter</sub></p>
+      <h3><a href="https://github.com/Mian-Basam/digit-recognition-api">Digit Recognition API</a></h3>
+      <p>Trains and compares four classifiers, reaches 98% accuracy on held-out images and serves predictions over HTTP.</p>
+      <p><sub>Python · scikit-learn · FastAPI · pytest</sub></p>
     </td>
   </tr>
 </table>
@@ -175,6 +175,7 @@ AI products and full-stack web applications, with source code.
 
 | Project | What it does |
 |---|---|
+| **[OpenCV Image Processing Lab](https://github.com/Mian-Basam/OpenCV-Image-Processing)** | Hands-on computer vision lab with 12 tasks and worked solutions<br><sub>Python · OpenCV · Jupyter</sub> |
 | **[Smart Note Editor](https://github.com/Mian-Basam/smart-note-editor-react)** | Notion-style editor with slash commands and auto-save<br><sub>React 19 · Vite</sub> |
 | **[Interview Quiz Dashboard](https://github.com/Mian-Basam/react-interview-quiz-dashboard)** | Timed React and JavaScript quiz with filters and scoring<br><sub>React 19 · Custom hooks</sub> |
 | **[Zing It](https://github.com/Mian-Basam/zing-it-django-music-playlist)** | Multi-page music playlist app with template inheritance, dynamic routes and Docker<br><sub>Django · Python</sub> |
