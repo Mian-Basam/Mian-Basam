@@ -9,6 +9,8 @@ I am a product-focused software engineer working in **AI/ML** and the **MERN sta
 
 At [Educative](https://www.educative.io), I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously taught machine learning, AI, data science and web development at PUCIT, FAST and UMT.
 
+**Based in:** Pakistan (UTC+5)
+
 ## Live tools
 
 Tools I designed and built end to end. Each one runs in the browser, with no installation or sign-up.
@@ -200,31 +202,19 @@ In-depth, code-first technical tutorials, published on **[my blog](https://mian-
 
 | Role | Where | When |
 |---|---|---|
-| **Software Engineer, Project Manager and Technical Team Lead** | Educative | 2021–present |
+| **Software Engineer and Technical Team Lead** | Educative | 2021–present |
 | **Lecturer and Lab Instructor** | PUCIT, FAST and UMT | 2016–2021 |
 | **Software Engineer** | SolutionInn | 2016–2017 |
 
-**Education:** MS Computer Science, FAST NUCES · BS Computer Science, PUCIT
+**Education:** MS Computer Science, FAST NUCES (2018–2020) · BS Computer Science, PUCIT (2013–2017)
 
-<details>
-<summary><b>What I do as a team lead</b></summary>
+**At Educative**
 
-| Area | What I do |
-|---|---|
-| **Team leadership** | Delegate responsibilities, monitor individual and team performance, and keep work aligned with project goals and deadlines |
-| **Planning & delivery** | Build project plans, define milestones, prioritize tasks, track progress and deliver on time |
-| **Agile & sprints** | Plan sprints, facilitate sprint planning and retrospectives, and monitor progress through each cycle |
-| **Technical leadership** | Give hands-on help with complex problems, review implementations and clear development blockers |
-| **Architecture & system design** | Analyze existing application architecture, identify bottlenecks and design improvements |
-| **Debugging & root cause analysis** | Investigate issues, find root causes and guide the team to effective fixes |
-| **Mentorship** | Identify skill gaps, set growth plans and coach team members technically and professionally |
-| **Performance evaluation** | Assess contributions, quality and productivity, and give constructive feedback |
-| **Process improvement** | Analyze sprint outcomes, remove recurring bottlenecks and improve team efficiency |
-| **Reporting** | Sprint reports, progress updates, performance summaries, blocker reports and operational docs for stakeholders |
-| **Stakeholders & risk** | Communicate status, manage dependencies and priorities, escalate critical blockers and coordinate solutions |
-| **Quality assurance** | Review and validate deliverables against requirements and technical standards |
-
-</details>
+- Build web platforms, AI content pipelines and internal tools for technical learning
+- Built Playwright checks that replace hours of manual QA
+- Analyze application architecture, find bottlenecks and design improvements
+- Plan sprints, review implementations, trace root causes and clear blockers
+- Mentor engineers, set growth plans and give regular feedback
 
 ## Tech stack
 
