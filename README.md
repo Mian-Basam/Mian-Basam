@@ -5,13 +5,13 @@
 <a href="https://www.linkedin.com/in/mian-basam-ahmad-68b997147/"><img src="https://img.shields.io/badge/LinkedIn-14463A?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:mbasamahmad@gmail.com"><img src="https://img.shields.io/badge/Email-14463A?style=for-the-badge" alt="Email"></a>
 
-I work across product engineering, technical leadership and computer science education. I design and deliver AI applications, full-stack web products and the CI/CD and observability systems behind them. I also analyze the architecture of existing applications, identify weaknesses and redesign them to improve performance, scalability and maintainability.
+I am a product-focused software engineer working in **AI/ML** and the **MERN stack**. I build AI-powered web products with MongoDB, Express, React and Node.js, from the interface and API through to deployment. I also analyze the architecture of existing applications, identify weaknesses and redesign them to improve performance, scalability and maintainability.
 
-At [Educative](https://www.educative.io), I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously lectured in computer science at PUCIT, FAST and UMT.
+At [Educative](https://www.educative.io), I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously taught machine learning, AI, data science and web development at PUCIT, FAST and UMT.
 
 ## Live tools
 
-Production-ready tools, designed and built end to end. Each one runs in the browser, with no installation or sign-up.
+Tools I designed and built end to end. Each one runs in the browser, with no installation or sign-up.
 
 <table>
   <tr>
@@ -97,14 +97,14 @@ Interactive presentations on AI, software delivery and engineering practice, wit
 
 ## Selected projects
 
-Open-source work in applied AI, DevOps and web engineering.
+AI products and full-stack web applications, with source code.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/ai-deep-research-agent">AI Deep Research Agent</a></h3>
-      <p>Autonomous research agent that explores the web recursively and produces a fully sourced report, through a web interface or CLI.</p>
-      <p><sub>Next.js · TypeScript · OpenAI / DeepSeek · Firecrawl</sub></p>
+      <h3><a href="https://github.com/Mian-Basam/Ecommerce">ShopOnline</a></h3>
+      <p>Full-stack store with products, deals, reviews, authentication and a persistent cart.</p>
+      <p><sub>Next.js · React · Express · Node.js · MongoDB</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mian-Basam/interview-guide-generator">Interview Guide Generator</a></h3>
@@ -114,21 +114,21 @@ Open-source work in applied AI, DevOps and web engineering.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/mediashelf-cloudinary-file-manager">MediaShelf</a></h3>
-      <p>Self-hosted Cloudinary file manager with signed uploads, instant search and AI background editing.</p>
-      <p><sub>Next.js · TypeScript · Cloudinary</sub></p>
+      <h3><a href="https://github.com/Mian-Basam/ai-image-analyzer-gpt4o">AI Image Analyzer</a></h3>
+      <p>Describes an image, extracts its text or answers questions about it.</p>
+      <p><sub>React · Express · Node.js · GPT-4o</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/payflow-devops-pipeline">PayFlow CI/CD Pipeline</a></h3>
-      <p>End-to-end pipeline with Trivy scanning, canary deploys and automatic rollback.</p>
-      <p><sub>Jenkins · TeamCity · GitHub Actions · Kubernetes</sub></p>
+      <h3><a href="https://github.com/Mian-Basam/mediashelf-cloudinary-file-manager">MediaShelf</a></h3>
+      <p>Self-hosted media manager with signed uploads, instant search and AI background editing.</p>
+      <p><sub>Next.js · TypeScript · Cloudinary</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/observability-stack">Observability Stack</a></h3>
-      <p>Metrics, logs and alerting with chaos endpoints, alert unit tests and runbooks.</p>
-      <p><sub>Prometheus · Grafana · Loki · Alertmanager · Zabbix</sub></p>
+      <h3><a href="https://github.com/Mian-Basam/ai-deep-research-agent">AI Deep Research Agent</a></h3>
+      <p>Web interface, streaming API and mock server for a recursive research agent that writes sourced reports. Engine based on <a href="https://github.com/dzhng/deep-research">deep-research</a> by David Zhang.</p>
+      <p><sub>Next.js · TypeScript · OpenAI / DeepSeek · Firecrawl</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mian-Basam/launch-readiness-board">Launch Readiness Board</a></h3>
@@ -146,13 +146,14 @@ Open-source work in applied AI, DevOps and web engineering.
 | Project | What it does |
 |---|---|
 | **[AI Content Studio](https://github.com/Mian-Basam/Mobile-Course-Educative)** | Multi-stage pipelines that generate blogs, newsletters and mobile courses, with streaming and image generation<br><sub>Next.js · TypeScript · LLM APIs</sub> |
-| **[AI Image Analyzer](https://github.com/Mian-Basam/ai-image-analyzer-gpt4o)** | Describes an image, reads the text in it, or answers questions about it<br><sub>React · Vite · Express · GPT-4o</sub> |
 | **[Flask GPT Chatbot](https://github.com/Mian-Basam/Chat-bot-using-openAI)** | Context-aware chatbot with saved conversation history<br><sub>Flask · OpenAI · SQLite · Docker</sub> |
 
 ### DevOps and infrastructure
 
 | Project | What it does |
 |---|---|
+| **[PayFlow CI/CD Pipeline](https://github.com/Mian-Basam/payflow-devops-pipeline)** | End-to-end pipeline with Trivy scanning, canary deploys and automatic rollback<br><sub>Jenkins · TeamCity · GitHub Actions · Kubernetes</sub> |
+| **[Observability Stack](https://github.com/Mian-Basam/observability-stack)** | Metrics, logs and alerting with chaos endpoints, alert unit tests and runbooks<br><sub>Prometheus · Grafana · Loki · Alertmanager · Zabbix</sub> |
 | **[DevOps Portfolio](https://github.com/Mian-Basam/devops-portfolio)** | Five hands-on DevOps projects, from Linux scripting to CI/CD on Kubernetes, each with one-command install and run<br><sub>Bash · Docker · Ansible · K8s</sub> |
 | **[Docker Three-Tier App](https://github.com/Mian-Basam/docker-three-tier-app)** | Nginx + Flask + PostgreSQL with secrets, healthchecks, scaling, backup/restore and e2e tests<br><sub>Docker Compose · Flask · PostgreSQL</sub> |
 | **[Ansible Infra Provisioning](https://github.com/Mian-Basam/ansible-infra-provisioning)** | Hardened servers, load balancer and zero-downtime rolling updates as code<br><sub>Ansible · Vagrant · Nginx</sub> |
@@ -162,7 +163,6 @@ Open-source work in applied AI, DevOps and web engineering.
 
 | Project | What it does |
 |---|---|
-| **[ShopOnline](https://github.com/Mian-Basam/Ecommerce)** | Full-stack store with products, deals, reviews, auth and cart<br><sub>Next.js 15 · Express · MongoDB</sub> |
 | **[FocusFlow](https://github.com/Mian-Basam/focusflow-react-kanban-task-manager)** | Kanban task manager with drag and drop, instant search and saved tasks<br><sub>React 19 · Vite</sub> |
 | **[Team Workspace Dashboard](https://github.com/Mian-Basam/react-team-workspace-dashboard)** | Project dashboard with Admin, Manager and Member roles<br><sub>React 19 · Context API</sub> |
 
@@ -230,10 +230,10 @@ In-depth, code-first technical tutorials, published on **[my blog](https://mian-
 
 | Area | Tools |
 |---|---|
+| **AI and ML** | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-14463A?style=flat-square&logo=openai&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-14463A?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-14463A?style=flat-square&logo=opencv&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-14463A?style=flat-square&logo=playwright&logoColor=white) |
+| **MERN and web** | ![MongoDB](https://img.shields.io/badge/MongoDB-14463A?style=flat-square&logo=mongodb&logoColor=white) ![Express](https://img.shields.io/badge/Express-14463A?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-14463A?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-14463A?style=flat-square&logo=nodedotjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-14463A?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14463A?style=flat-square&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-14463A?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-14463A?style=flat-square&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14463A?style=flat-square&logo=postgresql&logoColor=white) |
 | **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-14463A?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-14463A?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-14463A?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-14463A?style=flat-square&logo=gnubash&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-14463A?style=flat-square&logo=kotlin&logoColor=white) |
-| **Web** | ![React](https://img.shields.io/badge/React-14463A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-14463A?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-14463A?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-14463A?style=flat-square&logo=express&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14463A?style=flat-square&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-14463A?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-14463A?style=flat-square&logo=flask&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-14463A?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14463A?style=flat-square&logo=postgresql&logoColor=white) |
 | **DevOps** | ![Docker](https://img.shields.io/badge/Docker-14463A?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-14463A?style=flat-square&logo=kubernetes&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-14463A?style=flat-square&logo=ansible&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-14463A?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14463A?style=flat-square&logo=githubactions&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-14463A?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-14463A?style=flat-square&logo=grafana&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-14463A?style=flat-square&logo=nginx&logoColor=white) |
-| **AI and automation** | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-14463A?style=flat-square&logo=openai&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-14463A?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-14463A?style=flat-square&logo=opencv&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-14463A?style=flat-square&logo=playwright&logoColor=white) |
 
 ---
 
