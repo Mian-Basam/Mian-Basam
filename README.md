@@ -2,7 +2,7 @@
 
 **Software Engineer and Technical Team Lead at [Educative](https://www.educative.io)**
 
-Software engineer and team lead with 10 years of experience across product engineering, technical leadership and computer science education. I design and deliver AI applications, full-stack web products and the CI/CD and observability systems behind them.
+I work across product engineering, technical leadership and computer science education. I design and deliver AI applications, full-stack web products and the CI/CD and observability systems behind them.
 
 At Educative, I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously lectured in computer science at PUCIT, FAST and UMT.
 
