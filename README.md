@@ -9,8 +9,6 @@ I am a product-focused software engineer working in **AI/ML**, **Python** and th
 
 At [Educative](https://www.educative.io), I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously taught machine learning, AI, data science and web development at PUCIT, FAST and UMT.
 
-**Based in:** Pakistan (UTC+5)
-
 ## Live tools
 
 Tools I designed and built end to end. Each one runs in the browser, with no installation or sign-up.
@@ -180,7 +178,6 @@ AI products and full-stack web applications, with source code.
 | **[Smart Note Editor](https://github.com/Mian-Basam/smart-note-editor-react)** | Notion-style editor with slash commands and auto-save<br><sub>React 19 · Vite</sub> |
 | **[Interview Quiz Dashboard](https://github.com/Mian-Basam/react-interview-quiz-dashboard)** | Timed React and JavaScript quiz with filters and scoring<br><sub>React 19 · Custom hooks</sub> |
 | **[Zing It](https://github.com/Mian-Basam/zing-it-django-music-playlist)** | Multi-page music playlist app with template inheritance, dynamic routes and Docker<br><sub>Django · Python</sub> |
-| **[Build Status Checker](https://github.com/Mian-Basam/educative-docker-image-failure-testing)** | Verifies Docker image builds across course collections and writes a report<br><sub>Python · Playwright</sub> |
 | **[Scalable Node.js API](https://github.com/Mian-Basam/scalable-node-express-mongodb-api)** | Layered REST API boilerplate with centralized error handling<br><sub>Express 5 · MongoDB · Mongoose</sub> |
 | **[Express CRUD API](https://github.com/Mian-Basam/express-mongodb-crud-api)** | Beginner-friendly REST API with create, read, update and delete<br><sub>Express 5 · MongoDB · Mongoose</sub> |
 | **[MongoDB Atlas Starter](https://github.com/Mian-Basam/node-express-mongodb-atlas-starter)** | The smallest app that connects Node.js to MongoDB Atlas<br><sub>Node.js · Express · Mongoose</sub> |
