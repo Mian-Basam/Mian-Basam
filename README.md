@@ -27,13 +27,13 @@ Open one and start using it. There is nothing to install and no account to creat
       <a href="https://mian-basam.github.io/cvcraft-resume-builder/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/cvcraft.png" alt="CVCraft resume editor with a live preview" width="100%"></a>
       <h3><a href="https://mian-basam.github.io/cvcraft-resume-builder/">CVCraft</a></h3>
       <p>Build a resume or cover letter from 107 templates in 10 color themes. Click the page to edit it, then save a PDF.</p>
-      <p><a href="https://mian-basam.github.io/cvcraft-resume-builder/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/cvcraft-resume-builder">Code</a></p>
+      <p><a href="https://mian-basam.github.io/cvcraft-resume-builder/"><b>Open</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://mian-basam.github.io/PDF_Editor/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/pdf-editor.png" alt="PDF Editor with editable text and a highlight" width="100%"></a>
       <h3><a href="https://mian-basam.github.io/PDF_Editor/">PDF Editor</a></h3>
       <p>Edit the text in a PDF, highlight, sign, merge and reorder pages. Your files stay on your device.</p>
-      <p><a href="https://mian-basam.github.io/PDF_Editor/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/PDF_Editor">Code</a></p>
+      <p><a href="https://mian-basam.github.io/PDF_Editor/"><b>Open</b></a></p>
     </td>
   </tr>
   <tr>
@@ -41,13 +41,13 @@ Open one and start using it. There is nothing to install and no account to creat
       <a href="https://mian-basam.github.io/career-optimizer/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/resume-optimizer.png" alt="LinkedIn and Resume Optimizer" width="100%"></a>
       <h3><a href="https://mian-basam.github.io/career-optimizer/">LinkedIn & Resume Optimizer</a></h3>
       <p>Improve your profile or resume with 14 editable prompts and the AI provider you choose. You bring your own API key.</p>
-      <p><a href="https://mian-basam.github.io/career-optimizer/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/career-optimizer">Code</a></p>
+      <p><a href="https://mian-basam.github.io/career-optimizer/"><b>Open</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://mian-basam.github.io/image-text-tool/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/image-text-tool.png" alt="Image Text Tool with styled text on a banner" width="100%"></a>
       <h3><a href="https://mian-basam.github.io/image-text-tool/">Image Text Tool</a></h3>
       <p>Put richly styled text on any image, including Urdu and Arabic. Your images never leave the browser.</p>
-      <p><a href="https://mian-basam.github.io/image-text-tool/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/image-text-tool">Code</a></p>
+      <p><a href="https://mian-basam.github.io/image-text-tool/"><b>Open</b></a></p>
     </td>
   </tr>
 </table>
