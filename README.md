@@ -4,53 +4,80 @@
 
 ### Software Engineer & Technical Team Lead @ [Educative](https://www.educative.io)
 
-**Project Management · Agile & Scrum · Full-stack · DevOps · AI tooling**
+I build web tools, AI apps and the pipelines that ship them, and I teach what I learn.
 
-[![Live projects](https://img.shields.io/badge/Live_projects-6_online-16A34A?style=for-the-badge&logo=rocket&logoColor=white)](#-live-projects)
-[![Blog](https://img.shields.io/badge/Blog-mian--basam.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://mian-basam.github.io)
+[![Live tools](https://img.shields.io/badge/Live_tools-3_online-16A34A?style=for-the-badge&logo=rocket&logoColor=white)](#live-tools)
+[![Tech talks](https://img.shields.io/badge/Tech_talks-9_online-DB2777?style=for-the-badge&logo=slideshare&logoColor=white)](https://mian-basam.github.io/tech-talks/)
+[![Blog](https://img.shields.io/badge/Blog-Read-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://mian-basam.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mian-basam-ahmad-68b997147/)
-[![Online CV](https://img.shields.io/badge/Online_CV-View-0EA5E9?style=for-the-badge&logo=readthedocs&logoColor=white)](https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mbasamahmad@gmail.com)
+[![Online CV](https://img.shields.io/badge/Online_CV-View-0369A1?style=for-the-badge&logo=readthedocs&logoColor=white)](https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/)
+[![Email](https://img.shields.io/badge/Email-Contact-B93A2B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mbasamahmad@gmail.com)
 
 </div>
 
----
+I lead a cross-functional team of 3–5 engineers in Educative's **Project Vertical**, where I own sprint planning, delivery and mentoring. My engineering work covers AI-powered content tools, full-stack web apps, automation, CI/CD and observability. Before Educative I taught computer science at PUCIT, FAST and UMT for five years.
 
-I am a **Software Engineer and Technical Team Lead at Educative**, where I manage a cross-functional team of 3–5 engineers in the Project Vertical and own sprint planning, delivery, technical mentorship and continuous process improvement.
+## Live tools
 
-My engineering work spans web platforms, AI-powered content tools and the infrastructure behind them, including content pipelines, internal automation, CI/CD and observability. Prior to Educative, I spent five years as a university lecturer at PUCIT, FAST and UMT, teaching Data Structures, OOP, Databases, Web Development, Machine Learning, AI and Data Science.
-
-## 🌐 Live projects
-
-Everything here is online now. Open it in your browser, with nothing to install.
-
-| Project | What it is | Live URL | Code |
-|---|---|---|---|
-| **LinkedIn & Resume Optimizer** | Improve a LinkedIn profile or resume with 14 editable prompts and the AI provider of your choice (bring your own API key) | [mian-basam.github.io/career-optimizer](https://mian-basam.github.io/career-optimizer/) | [Repo](https://github.com/Mian-Basam/career-optimizer) |
-| **Image Text Tool** | Add richly styled text to any image, including Urdu and Arabic fonts. Images never leave your browser | [mian-basam.github.io/image-text-tool](https://mian-basam.github.io/image-text-tool/) | [Repo](https://github.com/Mian-Basam/image-text-tool) |
-| **Technical blog** | Step-by-step tutorials on AI, Python, React, Docker and machine learning | [mian-basam.github.io](https://mian-basam.github.io/) | [Repo](https://github.com/Mian-Basam/Mian-Basam.github.io) |
-| **Rethinking Business Processes in the Age of AI** | Guest talk for Business Process Management students, as an interactive slide deck | [mian-basam.github.io/rethinking-business-processes-ai](https://mian-basam.github.io/rethinking-business-processes-ai/) | [Repo](https://github.com/Mian-Basam/rethinking-business-processes-ai) |
-| **Coding Best Practice** | Interactive presentation on standards, naming, structure, workflow and debugging | [mian-basam.github.io/coding-best-practice](https://mian-basam.github.io/coding-best-practice/) | [Repo](https://github.com/Mian-Basam/coding-best-practice) |
-| **Online CV** | My experience, education and skills on one responsive page | [mian-basam.github.io/Online-CV](https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/) | [Repo](https://github.com/Mian-Basam/Online-CV-using-html-css-and-node-sever) |
+Open one and start using it. There is nothing to install and no account to create.
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/image-text-tool/"><img src="https://mian-basam.github.io/image-text-tool/assets/screenshot.png" alt="Image Text Tool editor" width="100%"></a><br><sub><b>Image Text Tool</b></sub></td>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/rethinking-business-processes-ai/"><img src="https://mian-basam.github.io/rethinking-business-processes-ai/screenshots/01-cover.png" alt="Title slide: Rethinking Business Processes in the Age of AI" width="100%"></a><br><sub><b>AI and business processes talk</b></sub></td>
-    <td width="33%" align="center"><a href="https://mian-basam.github.io/coding-best-practice/"><img src="https://mian-basam.github.io/coding-best-practice/screenshots/01-cover.png" alt="Title slide: Coding best practice" width="100%"></a><br><sub><b>Coding best practice talk</b></sub></td>
+    <td width="33%" valign="top">
+      <a href="https://mian-basam.github.io/cvcraft-resume-builder/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/cvcraft.png" alt="CVCraft resume editor with a live preview" width="100%"></a>
+      <h3><a href="https://mian-basam.github.io/cvcraft-resume-builder/">CVCraft</a></h3>
+      <p>Build a resume or cover letter from 107 templates in 10 color themes. Click the page to edit it, then save a PDF.</p>
+      <p><a href="https://mian-basam.github.io/cvcraft-resume-builder/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/cvcraft-resume-builder">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://mian-basam.github.io/career-optimizer/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/resume-optimizer.png" alt="LinkedIn and Resume Optimizer" width="100%"></a>
+      <h3><a href="https://mian-basam.github.io/career-optimizer/">LinkedIn & Resume Optimizer</a></h3>
+      <p>Improve your profile or resume with 14 editable prompts and the AI provider you choose. You bring your own API key.</p>
+      <p><a href="https://mian-basam.github.io/career-optimizer/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/career-optimizer">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://mian-basam.github.io/image-text-tool/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/image-text-tool.png" alt="Image Text Tool with styled text on a banner" width="100%"></a>
+      <h3><a href="https://mian-basam.github.io/image-text-tool/">Image Text Tool</a></h3>
+      <p>Put richly styled text on any image, including Urdu and Arabic. Your images never leave the browser.</p>
+      <p><a href="https://mian-basam.github.io/image-text-tool/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/image-text-tool">Code</a></p>
+    </td>
   </tr>
 </table>
 
-## 🔭 What I work on
+## Tech talks
 
-| Area | Focus |
-|---|---|
-| **Full-stack web apps** | Next.js, React, Node.js/Express, Flask, MongoDB, PostgreSQL |
-| **DevOps & cloud** | Docker, Kubernetes, Ansible, Jenkins, GitHub Actions, Prometheus/Grafana |
-| **AI tooling** | LLM pipelines that generate and review courses, blogs and practice questions |
-| **Automation** | Playwright checks and Bash/Python tools that save teams hours of manual work |
+Interactive presentations that run in the browser, with diagrams, exercises and demos you can play with. **[See all talks](https://mian-basam.github.io/tech-talks/)**
 
-## 🚀 Featured projects
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/ai/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/ai.png" alt="Title slide: AI, one algorithm at a time" width="100%"><br><b>AI, one algorithm at a time</b></a><br><sub>70 slides</sub></td>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/image-processing/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/image-processing.png" alt="Title slide: Image processing, step by step" width="100%"><br><b>Image processing, step by step</b></a><br><sub>45 slides</sub></td>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/machine-learning/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/machine-learning.png" alt="Title slide: Machine learning without the fear" width="100%"><br><b>Machine learning without the fear</b></a><br><sub>23 slides</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/building-with-llms/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/building-with-llms.png" alt="Title slide: Building real apps with LLMs" width="100%"><br><b>Building real apps with LLMs</b></a><br><sub>23 slides</sub></td>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/docker-kubernetes/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/docker-kubernetes.png" alt="Title slide: Docker and Kubernetes" width="100%"><br><b>Docker and Kubernetes</b></a><br><sub>24 slides</sub></td>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/ci-cd/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/ci-cd.png" alt="Title slide: CI/CD: ship it safely" width="100%"><br><b>CI/CD: ship it safely</b></a><br><sub>24 slides</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/tech-talks/agile-that-works/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/agile-that-works.png" alt="Title slide: Agile that actually works" width="100%"><br><b>Agile that actually works</b></a><br><sub>24 slides</sub></td>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/coding-best-practice/"><img src="https://mian-basam.github.io/coding-best-practice/screenshots/01-cover.png" alt="Title slide: Coding best practice" width="100%"><br><b>Coding best practice</b></a><br><sub>35 slides</sub></td>
+    <td width="33%" align="center"><a href="https://mian-basam.github.io/rethinking-business-processes-ai/"><img src="https://mian-basam.github.io/rethinking-business-processes-ai/screenshots/01-cover.png" alt="Title slide: Business processes in the age of AI" width="100%"><br><b>Business processes in the age of AI</b></a><br><sub>31 slides</sub></td>
+  </tr>
+</table>
+
+## Projects
+
+### AI apps
+
+| Project | What it does | Stack |
+|---|---|---|
+| [AI Deep Research Agent](https://github.com/Mian-Basam/ai-deep-research-agent) | Searches the web, follows new leads and writes a report that lists its sources. Web interface and command line | Next.js · TypeScript · OpenAI / DeepSeek · Firecrawl |
+| [Interview Guide Generator](https://github.com/Mian-Basam/interview-guide-generator) | Multi-agent app that turns a company name into an interview prep pack, with source-backed research and human review | Next.js · TypeScript · Claude / OpenAI / Gemini |
+| [AI Content Studio](https://github.com/Mian-Basam/Mobile-Course-Educative) | Multi-stage pipelines that generate blogs, newsletters and mobile courses, with streaming and image generation | Next.js · TypeScript · LLM APIs |
+| [AI Image Analyzer](https://github.com/Mian-Basam/ai-image-analyzer-gpt4o) | Describes an image, reads the text in it, or answers questions about it | React · Vite · Express · GPT-4o |
+| [MediaShelf](https://github.com/Mian-Basam/mediashelf-cloudinary-file-manager) | Self-hosted Cloudinary file manager with signed uploads, instant search and AI background editing | Next.js · TypeScript · Cloudinary |
+| [Flask GPT Chatbot](https://github.com/Mian-Basam/Chat-bot-using-openAI) | Context-aware chatbot with saved conversation history | Flask · OpenAI · SQLite · Docker |
 
 ### DevOps & infrastructure
 
@@ -63,48 +90,51 @@ Everything here is online now. Open it in your browser, with nothing to install.
 | [Ansible Infra Provisioning](https://github.com/Mian-Basam/ansible-infra-provisioning) | Hardened servers, load balancer and zero-downtime rolling updates as code | Ansible · Vagrant · Nginx |
 | [Linux Ops Toolkit](https://github.com/Mian-Basam/linux-ops-toolkit) | Production-style Bash tools for health reports, network checks and backups | Bash · systemd |
 
-### Full-stack & AI
+### Web apps
 
 | Project | What it does | Stack |
 |---|---|---|
-| [CVCraft](https://github.com/Mian-Basam/cvcraft-resume-builder) | Resume & cover-letter builder with 107 templates × 10 palettes, live A4 preview and click-to-edit | Next.js · React · Tailwind |
+| [PDF Editor](https://github.com/Mian-Basam/PDF_Editor) | Edit PDF text, annotate, sign, merge and reorder pages entirely in the browser | Next.js · TypeScript · pdf-lib |
 | [Launch Readiness Board](https://github.com/Mian-Basam/launch-readiness-board) | Jira-style sprint board with WIP limits, optimistic updates and offline-first sync | React 19 · Vite · TanStack Query |
 | [ShopOnline](https://github.com/Mian-Basam/Ecommerce) | Full-stack store with products, deals, reviews, auth and cart | Next.js 15 · Express · MongoDB |
-| [PDF Editor](https://github.com/Mian-Basam/PDF_Editor) | Edit PDF text, annotate, sign, merge and reorder pages entirely in the browser | Next.js · TypeScript · pdf-lib |
-| [Interview Guide Generator](https://github.com/Mian-Basam/interview-guide-generator) | Multi-agent app that turns a company name into an SEO-ready interview prep pack, with source-backed research and human-in-the-loop review | Next.js · TypeScript · Claude / OpenAI / Gemini |
-| [AI Content Studio](https://github.com/Mian-Basam/Mobile-Course-Educative) | Multi-stage AI pipelines that generate blogs, newsletters and mobile courses, with streaming and image generation | Next.js · TypeScript · LLM APIs |
-| [Flask GPT Chatbot](https://github.com/Mian-Basam/Chat-bot-using-openAI) | Context-aware chatbot with saved conversation history | Flask · OpenAI · SQLite · Docker |
-| [Build Status Checker](https://github.com/Mian-Basam/educative-docker-image-failure-testing) | Verifies Docker image builds across course collections and writes a report | Python · Playwright |
-| [Zing It](https://github.com/Mian-Basam/zing-it-django-music-playlist) | Multi-page music playlist app with template inheritance, dynamic routes and Docker | Django · Python |
-| [OpenCV Image Processing Lab](https://github.com/Mian-Basam/OpenCV-Image-Processing) | 12-task hands-on computer vision lab with worked solutions | Python · OpenCV · Jupyter |
+| [FocusFlow](https://github.com/Mian-Basam/focusflow-react-kanban-task-manager) | Kanban task manager with drag and drop, instant search and saved tasks | React 19 · Vite |
+| [Team Workspace Dashboard](https://github.com/Mian-Basam/react-team-workspace-dashboard) | Project dashboard with Admin, Manager and Member roles | React 19 · Context API |
 
-### React & Node.js
+<details>
+<summary><b>More projects, labs and starters</b></summary>
+<br>
 
 | Project | What it does | Stack |
 |---|---|---|
-| [FocusFlow](https://github.com/Mian-Basam/focusflow-react-kanban-task-manager) | Kanban task manager with drag and drop, instant search and saved tasks | React 19 · Vite |
-| [Team Workspace Dashboard](https://github.com/Mian-Basam/react-team-workspace-dashboard) | Project dashboard with Admin, Manager and Member roles | React 19 · Context API |
 | [Smart Note Editor](https://github.com/Mian-Basam/smart-note-editor-react) | Notion-style editor with slash commands and auto-save | React 19 · Vite |
 | [Interview Quiz Dashboard](https://github.com/Mian-Basam/react-interview-quiz-dashboard) | Timed React and JavaScript quiz with filters and scoring | React 19 · Custom hooks |
+| [Zing It](https://github.com/Mian-Basam/zing-it-django-music-playlist) | Multi-page music playlist app with template inheritance, dynamic routes and Docker | Django · Python |
+| [OpenCV Image Processing Lab](https://github.com/Mian-Basam/OpenCV-Image-Processing) | 12-task hands-on computer vision lab with worked solutions | Python · OpenCV · Jupyter |
+| [Build Status Checker](https://github.com/Mian-Basam/educative-docker-image-failure-testing) | Verifies Docker image builds across course collections and writes a report | Python · Playwright |
 | [Scalable Node.js API](https://github.com/Mian-Basam/scalable-node-express-mongodb-api) | Layered REST API boilerplate with centralized error handling | Express 5 · MongoDB · Mongoose |
+| [Express CRUD API](https://github.com/Mian-Basam/express-mongodb-crud-api) | Beginner-friendly REST API with create, read, update and delete | Express 5 · MongoDB · Mongoose |
+| [MongoDB Atlas Starter](https://github.com/Mian-Basam/node-express-mongodb-atlas-starter) | The smallest app that connects Node.js to MongoDB Atlas | Node.js · Express · Mongoose |
+| [React Components Starter](https://github.com/Mian-Basam/react-vite-jsx-components-starter) | First steps with JSX, components, props and lists | React 19 · Vite |
+| [Prompts](https://github.com/Mian-Basam/Prompts) | LLM prompts for technical blogs and Socratic AI tutors | Prompt engineering |
 
-## ✍️ Writing
+</details>
 
-I write practical, code-first tutorials on my blog: **[mian-basam.github.io](https://mian-basam.github.io)**
+## Writing
+
+Practical, code-first tutorials on **[my blog](https://mian-basam.github.io/)**, with [companion code](https://github.com/Mian-Basam/technical-blog-code).
 
 **Series:** [Text Classification and Bayesian Networks, Made Simple](https://mian-basam.github.io/series/text-classification-bayesian-networks/), 13 beginner-friendly parts with every number worked out by hand and checked in Python
 
-**Tutorials**
-
-- [Building an AI Assistant Using Python and FastAPI](https://mian-basam.github.io/blog/building-an-ai-assistant-with-python-and-fastapi/)
-- [React 19: Understanding Actions and useActionState](https://mian-basam.github.io/blog/react-19-actions-and-useactionstate/)
-- [Docker Compose Explained With Practical Examples](https://mian-basam.github.io/blog/docker-compose-explained-with-practical-examples/)
-- [Building an AI Application Using CrewAI](https://mian-basam.github.io/blog/building-an-ai-application-using-crewai/)
+- [Resume optimization prompts](https://mian-basam.github.io/blog/resume-optimization-prompts/) and [LinkedIn profile optimization prompts](https://mian-basam.github.io/blog/linkedin-profile-optimization-prompts/)
 - [REST API Development With FastAPI](https://mian-basam.github.io/blog/rest-api-development-with-fastapi/)
+- [Building an AI Application Using CrewAI](https://mian-basam.github.io/blog/building-an-ai-application-using-crewai/)
+- [Docker Compose Explained With Practical Examples](https://mian-basam.github.io/blog/docker-compose-explained-with-practical-examples/)
+- [React 19: Understanding Actions and useActionState](https://mian-basam.github.io/blog/react-19-actions-and-useactionstate/)
+- [Building an AI Assistant Using Python and FastAPI](https://mian-basam.github.io/blog/building-an-ai-assistant-with-python-and-fastapi/)
 
-## 🧭 Leadership
+## Leadership
 
-I lead a cross-functional team of 3–5 engineers in Educative's **Project Vertical**, as both Project Manager and Technical Team Lead.
+As both Project Manager and Technical Team Lead, I take care of:
 
 - **Delivery:** plan projects and sprints, set milestones and priorities, and keep work on schedule
 - **Technical direction:** review implementations, find root causes and clear blockers
@@ -131,30 +161,22 @@ I lead a cross-functional team of 3–5 engineers in Educative's **Project Verti
 
 </details>
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Languages:** ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 
-**Web:** ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+**Web:** ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 **DevOps:** ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 
-**AI & automation:** ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+**AI & automation:** ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 
-## 🎓 Background
+## Background
 
 - **MS Computer Science**, FAST NUCES
 - **BS Computer Science**, PUCIT
 - Software Engineer and Project Manager / Technical Team Lead (Project Vertical) at Educative (2021–present): lead a 3–5 person team, run sprints and Scrum, mentor engineers and drive automation · SolutionInn (2016–2017)
 - Lecturer & Lab Instructor at PUCIT, FAST and UMT (2016–2021)
-
-## 📊 Most used languages
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mian-Basam&layout=compact&hide_border=true&hide=jupyter%20notebook" alt="Top languages" />
-
-</div>
 
 ---
 
