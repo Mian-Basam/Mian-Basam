@@ -2,7 +2,7 @@
 
 **Software Engineer and Technical Team Lead at [Educative](https://www.educative.io)**
 
-I work across product engineering, technical leadership and computer science education. I design and deliver AI applications, full-stack web products and the CI/CD and observability systems behind them.
+I work across product engineering, technical leadership and computer science education. I design and deliver AI applications, full-stack web products and the CI/CD and observability systems behind them. I also analyze the architecture of existing applications, identify weaknesses and redesign them to improve performance, scalability and maintainability.
 
 At Educative, I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously lectured in computer science at PUCIT, FAST and UMT.
 
@@ -169,6 +169,7 @@ In-depth, code-first technical tutorials, published on **[my blog](https://mian-
 | **Planning & delivery** | Build project plans, define milestones, prioritize tasks, track progress and deliver on time |
 | **Agile & sprints** | Plan sprints, facilitate sprint planning and retrospectives, and monitor progress through each cycle |
 | **Technical leadership** | Give hands-on help with complex problems, review implementations and clear development blockers |
+| **Architecture & system design** | Analyze existing application architecture, identify bottlenecks and design improvements |
 | **Debugging & root cause analysis** | Investigate issues, find root causes and guide the team to effective fixes |
 | **Mentorship** | Identify skill gaps, set growth plans and coach team members technically and professionally |
 | **Performance evaluation** | Assess contributions, quality and productivity, and give constructive feedback |
