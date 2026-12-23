@@ -1,11 +1,11 @@
-<img src="assets/profile-banner.svg?v=2" alt="Mian Basam Ahmad, Software Engineer and Technical Team Lead" width="100%">
+<img src="assets/profile-banner.svg?v=3" alt="Mian Basam Ahmad, Software Engineer and Technical Team Lead" width="100%">
 
 <a href="https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/"><img src="https://img.shields.io/badge/Online_CV-14463A?style=for-the-badge" alt="Online CV"></a>
 <a href="https://mian-basam.github.io/"><img src="https://img.shields.io/badge/Blog-14463A?style=for-the-badge" alt="Blog"></a>
 <a href="https://www.linkedin.com/in/mian-basam-ahmad-68b997147/"><img src="https://img.shields.io/badge/LinkedIn-14463A?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:mbasamahmad@gmail.com"><img src="https://img.shields.io/badge/Email-14463A?style=for-the-badge" alt="Email"></a>
 
-I am a product-focused software engineer working in **AI/ML** and the **MERN stack**. I build AI-powered web products with MongoDB, Express, React and Node.js, from the interface and API through to deployment. I also analyze the architecture of existing applications, identify weaknesses and redesign them to improve performance, scalability and maintainability.
+I am a product-focused software engineer working in **AI/ML**, **Python** and the **MERN stack**. I build AI-powered web products with Python, MongoDB, Express, React and Node.js, from the interface and API through to deployment. I also analyze the architecture of existing applications, identify weaknesses and redesign them to improve performance, scalability and maintainability.
 
 At [Educative](https://www.educative.io), I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously taught machine learning, AI, data science and web development at PUCIT, FAST and UMT.
 
@@ -138,16 +138,22 @@ AI products and full-stack web applications, with source code.
       <p><sub>React 19 · Vite · TanStack Query</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/Chat-bot-using-openAI">Flask GPT Chatbot</a></h3>
+      <p>Context-aware chatbot with saved conversation history.</p>
+      <p><sub>Python · Flask · OpenAI · SQLite · Docker</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/OpenCV-Image-Processing">OpenCV Image Processing Lab</a></h3>
+      <p>Hands-on computer vision lab with 12 tasks and worked solutions.</p>
+      <p><sub>Python · OpenCV · Jupyter</sub></p>
+    </td>
+  </tr>
 </table>
 
 <details>
 <summary><b>More projects</b></summary>
-
-### AI apps
-
-| Project | What it does |
-|---|---|
-| **[Flask GPT Chatbot](https://github.com/Mian-Basam/Chat-bot-using-openAI)** | Context-aware chatbot with saved conversation history<br><sub>Flask · OpenAI · SQLite · Docker</sub> |
 
 ### DevOps and infrastructure
 
@@ -174,7 +180,6 @@ AI products and full-stack web applications, with source code.
 | **[Smart Note Editor](https://github.com/Mian-Basam/smart-note-editor-react)** | Notion-style editor with slash commands and auto-save<br><sub>React 19 · Vite</sub> |
 | **[Interview Quiz Dashboard](https://github.com/Mian-Basam/react-interview-quiz-dashboard)** | Timed React and JavaScript quiz with filters and scoring<br><sub>React 19 · Custom hooks</sub> |
 | **[Zing It](https://github.com/Mian-Basam/zing-it-django-music-playlist)** | Multi-page music playlist app with template inheritance, dynamic routes and Docker<br><sub>Django · Python</sub> |
-| **[OpenCV Image Processing Lab](https://github.com/Mian-Basam/OpenCV-Image-Processing)** | 12-task hands-on computer vision lab with worked solutions<br><sub>Python · OpenCV · Jupyter</sub> |
 | **[Build Status Checker](https://github.com/Mian-Basam/educative-docker-image-failure-testing)** | Verifies Docker image builds across course collections and writes a report<br><sub>Python · Playwright</sub> |
 | **[Scalable Node.js API](https://github.com/Mian-Basam/scalable-node-express-mongodb-api)** | Layered REST API boilerplate with centralized error handling<br><sub>Express 5 · MongoDB · Mongoose</sub> |
 | **[Express CRUD API](https://github.com/Mian-Basam/express-mongodb-crud-api)** | Beginner-friendly REST API with create, read, update and delete<br><sub>Express 5 · MongoDB · Mongoose</sub> |
@@ -219,9 +224,9 @@ In-depth, code-first technical tutorials, published on **[my blog](https://mian-
 
 | Area | Tools |
 |---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-14463A?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-14463A?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-14463A?style=flat-square&logo=javascript&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-14463A?style=flat-square&logo=gnubash&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-14463A?style=flat-square&logo=kotlin&logoColor=white) |
 | **AI and ML** | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-14463A?style=flat-square&logo=openai&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-14463A?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-14463A?style=flat-square&logo=opencv&logoColor=white) |
 | **MERN and web** | ![MongoDB](https://img.shields.io/badge/MongoDB-14463A?style=flat-square&logo=mongodb&logoColor=white) ![Express](https://img.shields.io/badge/Express-14463A?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-14463A?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-14463A?style=flat-square&logo=nodedotjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-14463A?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14463A?style=flat-square&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-14463A?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-14463A?style=flat-square&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14463A?style=flat-square&logo=postgresql&logoColor=white) |
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-14463A?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-14463A?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-14463A?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-14463A?style=flat-square&logo=gnubash&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-14463A?style=flat-square&logo=kotlin&logoColor=white) |
 | **DevOps and testing** | ![Docker](https://img.shields.io/badge/Docker-14463A?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-14463A?style=flat-square&logo=kubernetes&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-14463A?style=flat-square&logo=ansible&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-14463A?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14463A?style=flat-square&logo=githubactions&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-14463A?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-14463A?style=flat-square&logo=grafana&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-14463A?style=flat-square&logo=nginx&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-14463A?style=flat-square&logo=playwright&logoColor=white) |
 
 ---
