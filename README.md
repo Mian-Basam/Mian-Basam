@@ -6,7 +6,7 @@
 
 I build web tools, AI apps and the pipelines that ship them, and I teach what I learn.
 
-[![Live tools](https://img.shields.io/badge/Live_tools-3_online-16A34A?style=for-the-badge&logo=rocket&logoColor=white)](#live-tools)
+[![Live tools](https://img.shields.io/badge/Live_tools-4_online-16A34A?style=for-the-badge&logo=rocket&logoColor=white)](#live-tools)
 [![Tech talks](https://img.shields.io/badge/Tech_talks-9_online-DB2777?style=for-the-badge&logo=slideshare&logoColor=white)](https://mian-basam.github.io/tech-talks/)
 [![Blog](https://img.shields.io/badge/Blog-Read-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://mian-basam.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mian-basam-ahmad-68b997147/)
@@ -23,19 +23,27 @@ Open one and start using it. There is nothing to install and no account to creat
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://mian-basam.github.io/cvcraft-resume-builder/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/cvcraft.png" alt="CVCraft resume editor with a live preview" width="100%"></a>
       <h3><a href="https://mian-basam.github.io/cvcraft-resume-builder/">CVCraft</a></h3>
       <p>Build a resume or cover letter from 107 templates in 10 color themes. Click the page to edit it, then save a PDF.</p>
       <p><a href="https://mian-basam.github.io/cvcraft-resume-builder/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/cvcraft-resume-builder">Code</a></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://mian-basam.github.io/PDF_Editor/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/pdf-editor.png" alt="PDF Editor with editable text and a highlight" width="100%"></a>
+      <h3><a href="https://mian-basam.github.io/PDF_Editor/">PDF Editor</a></h3>
+      <p>Edit the text in a PDF, highlight, sign, merge and reorder pages. Your files stay on your device.</p>
+      <p><a href="https://mian-basam.github.io/PDF_Editor/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/PDF_Editor">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://mian-basam.github.io/career-optimizer/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/resume-optimizer.png" alt="LinkedIn and Resume Optimizer" width="100%"></a>
       <h3><a href="https://mian-basam.github.io/career-optimizer/">LinkedIn & Resume Optimizer</a></h3>
       <p>Improve your profile or resume with 14 editable prompts and the AI provider you choose. You bring your own API key.</p>
       <p><a href="https://mian-basam.github.io/career-optimizer/"><b>Open</b></a> · <a href="https://github.com/Mian-Basam/career-optimizer">Code</a></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://mian-basam.github.io/image-text-tool/"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/image-text-tool.png" alt="Image Text Tool with styled text on a banner" width="100%"></a>
       <h3><a href="https://mian-basam.github.io/image-text-tool/">Image Text Tool</a></h3>
       <p>Put richly styled text on any image, including Urdu and Arabic. Your images never leave the browser.</p>
@@ -94,7 +102,6 @@ Interactive presentations that run in the browser, with diagrams, exercises and 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [PDF Editor](https://github.com/Mian-Basam/PDF_Editor) | Edit PDF text, annotate, sign, merge and reorder pages entirely in the browser | Next.js · TypeScript · pdf-lib |
 | [Launch Readiness Board](https://github.com/Mian-Basam/launch-readiness-board) | Jira-style sprint board with WIP limits, optimistic updates and offline-first sync | React 19 · Vite · TanStack Query |
 | [ShopOnline](https://github.com/Mian-Basam/Ecommerce) | Full-stack store with products, deals, reviews, auth and cart | Next.js 15 · Express · MongoDB |
 | [FocusFlow](https://github.com/Mian-Basam/focusflow-react-kanban-task-manager) | Kanban task manager with drag and drop, instant search and saved tasks | React 19 · Vite |
