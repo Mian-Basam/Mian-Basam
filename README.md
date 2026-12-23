@@ -147,7 +147,6 @@ AI products and full-stack web applications, with source code.
 
 | Project | What it does |
 |---|---|
-| **[AI Content Studio](https://github.com/Mian-Basam/Mobile-Course-Educative)** | Multi-stage pipelines that generate blogs, newsletters and mobile courses, with streaming and image generation<br><sub>Next.js · TypeScript · LLM APIs</sub> |
 | **[Flask GPT Chatbot](https://github.com/Mian-Basam/Chat-bot-using-openAI)** | Context-aware chatbot with saved conversation history<br><sub>Flask · OpenAI · SQLite · Docker</sub> |
 
 ### DevOps and infrastructure
