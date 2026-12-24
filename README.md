@@ -6,7 +6,7 @@
 <a href="https://www.linkedin.com/in/mian-basam-ahmad-68b997147/"><img src="https://img.shields.io/badge/LinkedIn-14463A?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:mbasamahmad@gmail.com"><img src="https://img.shields.io/badge/Email-14463A?style=for-the-badge" alt="Email"></a>
 
-I am a product-focused software engineer working in **AI/ML**, **Python** and the **MERN stack**. I build AI-powered web products with Python, MongoDB, Express, React and Node.js, from the interface and API through to deployment. I also analyze the architecture of existing applications, identify weaknesses and redesign them to improve performance, scalability and maintainability.
+I am a product-focused software engineer working in **AI/ML**, **Python** and the **MERN stack**. I build AI-powered web products with Python, MongoDB, Express, React and Node.js, from the interface and API through to deployment. I also analyze the architecture of existing applications, identify weaknesses and redesign them to improve performance, scalability and maintainability. [See an example](#architecture-and-performance).
 
 At [Educative](https://www.educative.io), I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously taught machine learning, AI, data science and web development at PUCIT, FAST and UMT.
 
@@ -95,6 +95,19 @@ Interactive presentations on AI, software delivery and engineering practice, wit
 </table>
 
 </details>
+
+## Architecture and performance
+
+**ShopOnline: reviewing and fixing a store under load.** I tested the API with 20,000 products, 60,000 reviews and 50,000 orders, then fixed four problems, each in its own pull request.
+
+| | Before | After |
+|---|---|---|
+| Items sold with 100 in stock | 487 | **100** |
+| Post a review, p95 | 252.9 ms | **11.9 ms** |
+| Product list, p95 | 508.7 ms | **38.7 ms** |
+| Product page, p95 | 394.8 ms | **68.5 ms** |
+
+**[Read the case study](https://github.com/Mian-Basam/Ecommerce/blob/main/docs/architecture-review.md)** · [Pull requests](https://github.com/Mian-Basam/Ecommerce/pulls?q=is%3Apr+is%3Amerged) · [Beginner-friendly article](https://mian-basam.github.io/blog/how-i-stopped-an-online-store-from-overselling/)
 
 ## Selected projects
 
