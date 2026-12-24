@@ -3,6 +3,8 @@
 <a href="https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/"><img src="https://img.shields.io/badge/Online_CV-14463A?style=for-the-badge" alt="Online CV"></a>
 <a href="https://mian-basam.github.io/Online-CV-using-html-css-and-node-sever/classic/"><img src="https://img.shields.io/badge/Classic_CV-14463A?style=for-the-badge" alt="Classic CV"></a>
 <a href="https://mian-basam.github.io/"><img src="https://img.shields.io/badge/Blog-14463A?style=for-the-badge" alt="Blog"></a>
+<a href="https://mian-basam.github.io/ai-learning-series/"><img src="https://img.shields.io/badge/AI_Learning-14463A?style=for-the-badge" alt="AI Learning"></a>
+<a href="https://mian-basam.github.io/tech-talks/"><img src="https://img.shields.io/badge/Tech_Talks-14463A?style=for-the-badge" alt="Tech Talks"></a>
 <a href="https://www.linkedin.com/in/mian-basam-ahmad-68b997147/"><img src="https://img.shields.io/badge/LinkedIn-14463A?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:mbasamahmad@gmail.com"><img src="https://img.shields.io/badge/Email-14463A?style=for-the-badge" alt="Email"></a>
 
