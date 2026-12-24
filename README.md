@@ -10,6 +10,101 @@ I am a product-focused software engineer working in **AI/ML**, **Python** and th
 
 At [Educative](https://www.educative.io), I lead a team of 3–5 engineers in the Project Vertical and am accountable for planning, technical direction, delivery and mentoring. I previously taught machine learning, AI, data science and web development at PUCIT, FAST and UMT.
 
+## Architecture and performance
+
+**ShopOnline: reviewing and fixing a store under load.** I tested the API with 20,000 products, 60,000 reviews and 50,000 orders, then fixed four problems, each in its own pull request.
+
+| | Before | After |
+|---|---|---|
+| Items sold with 100 in stock | 487 | **100** |
+| Post a review, p95 | 252.9 ms | **11.9 ms** |
+| Product list, p95 | 508.7 ms | **38.7 ms** |
+| Product page, p95 | 394.8 ms | **68.5 ms** |
+
+**[Read the case study](https://github.com/Mian-Basam/Ecommerce/blob/main/docs/architecture-review.md)** · [Pull requests](https://github.com/Mian-Basam/Ecommerce/pulls?q=is%3Apr+is%3Amerged) · [Beginner-friendly article](https://mian-basam.github.io/blog/how-i-stopped-an-online-store-from-overselling/)
+
+## Selected projects
+
+AI products and full-stack web applications, with source code.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/Ecommerce">ShopOnline</a></h3>
+      <p>Full-stack store with search, reviews, authentication and checkout. Load-tested, with API tests that run on every change.</p>
+      <p><sub>Next.js · React · Express · Node.js · MongoDB</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/interview-guide-generator">Interview Guide Generator</a></h3>
+      <p>Multi-agent system that generates company-specific interview guides, with source-backed research and human review.</p>
+      <p><sub>Next.js · TypeScript · Claude / OpenAI / Gemini</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/ai-image-analyzer-gpt4o">AI Image Analyzer</a></h3>
+      <p>Describes an image, extracts its text or answers questions about it.</p>
+      <p><sub>React · Express · Node.js · GPT-4o</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/digit-recognition-api">Digit Recognition API</a></h3>
+      <p>Trains and compares four classifiers, reaches 98% accuracy on held-out images and serves predictions over HTTP.</p>
+      <p><sub>Python · scikit-learn · FastAPI · pytest</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/ai-deep-research-agent">AI Deep Research Agent</a></h3>
+      <p>Web interface, streaming API and mock server for a recursive research agent that writes sourced reports. Engine based on <a href="https://github.com/dzhng/deep-research">deep-research</a> by David Zhang.</p>
+      <p><sub>Next.js · TypeScript · OpenAI / DeepSeek · Firecrawl</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mian-Basam/Chat-bot-using-openAI">Flask GPT Chatbot</a></h3>
+      <p>Context-aware chatbot with private, saved history for each visitor.</p>
+      <p><sub>Python · Flask · OpenAI · SQLite · Docker</sub></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+
+### DevOps and infrastructure
+
+| Project | What it does |
+|---|---|
+| **[PayFlow CI/CD Pipeline](https://github.com/Mian-Basam/payflow-devops-pipeline)** | End-to-end pipeline with Trivy scanning, canary deploys and automatic rollback<br><sub>Jenkins · TeamCity · GitHub Actions · Kubernetes</sub> |
+| **[Observability Stack](https://github.com/Mian-Basam/observability-stack)** | Metrics, logs and alerting with chaos endpoints, alert unit tests and runbooks<br><sub>Prometheus · Grafana · Loki · Alertmanager · Zabbix</sub> |
+| **[DevOps Portfolio](https://github.com/Mian-Basam/devops-portfolio)** | Five hands-on DevOps projects, from Linux scripting to CI/CD on Kubernetes, each with one-command install and run<br><sub>Bash · Docker · Ansible · K8s</sub> |
+| **[Docker Three-Tier App](https://github.com/Mian-Basam/docker-three-tier-app)** | Nginx + Flask + PostgreSQL with secrets, healthchecks, scaling, backup/restore and e2e tests<br><sub>Docker Compose · Flask · PostgreSQL</sub> |
+| **[Ansible Infra Provisioning](https://github.com/Mian-Basam/ansible-infra-provisioning)** | Hardened servers, load balancer and zero-downtime rolling updates as code<br><sub>Ansible · Vagrant · Nginx</sub> |
+| **[Linux Ops Toolkit](https://github.com/Mian-Basam/linux-ops-toolkit)** | Production-style Bash tools for health reports, network checks and backups<br><sub>Bash · systemd</sub> |
+
+### Web apps
+
+| Project | What it does |
+|---|---|
+| **[MediaShelf](https://github.com/Mian-Basam/mediashelf-cloudinary-file-manager)** | Self-hosted media manager with signed uploads, instant search and AI background editing<br><sub>Next.js · TypeScript · Cloudinary</sub> |
+| **[Launch Readiness Board](https://github.com/Mian-Basam/launch-readiness-board)** | Jira-style sprint board with WIP limits, optimistic updates and offline-first sync<br><sub>React 19 · Vite · TanStack Query</sub> |
+| **[FocusFlow](https://github.com/Mian-Basam/focusflow-react-kanban-task-manager)** | Kanban task manager with drag and drop, instant search and saved tasks<br><sub>React 19 · Vite</sub> |
+| **[Team Workspace Dashboard](https://github.com/Mian-Basam/react-team-workspace-dashboard)** | Project dashboard with Admin, Manager and Member roles<br><sub>React 19 · Context API</sub> |
+
+### Labs and starters
+
+| Project | What it does |
+|---|---|
+| **[OpenCV Image Processing Lab](https://github.com/Mian-Basam/OpenCV-Image-Processing)** | Hands-on computer vision lab with 12 tasks and worked solutions<br><sub>Python · OpenCV · Jupyter</sub> |
+| **[Smart Note Editor](https://github.com/Mian-Basam/smart-note-editor-react)** | Notion-style editor with slash commands and auto-save<br><sub>React 19 · Vite</sub> |
+| **[Interview Quiz Dashboard](https://github.com/Mian-Basam/react-interview-quiz-dashboard)** | Timed React and JavaScript quiz with filters and scoring<br><sub>React 19 · Custom hooks</sub> |
+| **[Zing It](https://github.com/Mian-Basam/zing-it-django-music-playlist)** | Multi-page music playlist app with template inheritance, dynamic routes and Docker<br><sub>Django · Python</sub> |
+| **[Scalable Node.js API](https://github.com/Mian-Basam/scalable-node-express-mongodb-api)** | Layered REST API boilerplate with centralized error handling<br><sub>Express 5 · MongoDB · Mongoose</sub> |
+| **[Express CRUD API](https://github.com/Mian-Basam/express-mongodb-crud-api)** | Beginner-friendly REST API with create, read, update and delete<br><sub>Express 5 · MongoDB · Mongoose</sub> |
+| **[MongoDB Atlas Starter](https://github.com/Mian-Basam/node-express-mongodb-atlas-starter)** | The smallest app that connects Node.js to MongoDB Atlas<br><sub>Node.js · Express · Mongoose</sub> |
+| **[React Components Starter](https://github.com/Mian-Basam/react-vite-jsx-components-starter)** | First steps with JSX, components, props and lists<br><sub>React 19 · Vite</sub> |
+| **[Prompts](https://github.com/Mian-Basam/Prompts)** | LLM prompts for technical blogs and Socratic AI tutors<br><sub>Prompt engineering</sub> |
+
+</details>
+
 ## Live tools
 
 Tools I designed and built end to end. Each one runs in the browser, with no installation or sign-up.
@@ -45,11 +140,36 @@ Tools I designed and built end to end. Each one runs in the browser, with no ins
   </tr>
 </table>
 
-## AI Learning Series
+## Experience
 
-<a href="https://mian-basam.github.io/ai-learning-series/"><img src="assets/ai-learning-series.svg" alt="AI Learning Series: 20 interactive machine learning lessons for beginners" width="100%"></a>
+| Role | Where | When |
+|---|---|---|
+| **Software Engineer and Technical Team Lead** | Educative | 2021–present |
+| **Lecturer and Lab Instructor** | PUCIT, FAST and UMT | 2016–2021 |
+| **Software Engineer** | SolutionInn | 2016–2017 |
 
-A structured, 20-lesson introduction to machine learning, drawing on my years of university teaching. Each lesson combines interactive demonstrations, a worked example, a Python implementation and an assessment quiz. No prior programming or statistics is required. **[Start learning](https://mian-basam.github.io/ai-learning-series/)**
+**At Educative**
+
+- Build web platforms, AI content pipelines and internal tools for technical learning
+- Built Playwright checks that replace hours of manual QA
+- Analyze application architecture, find bottlenecks and design improvements
+- Plan sprints, review implementations, trace root causes and clear blockers
+- Mentor engineers, set growth plans and give regular feedback
+
+**Education:** MS Computer Science, FAST NUCES (2018–2020) · BS Computer Science, PUCIT (2013–2017)
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-14463A?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-14463A?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-14463A?style=flat-square&logo=javascript&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-14463A?style=flat-square&logo=gnubash&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-14463A?style=flat-square&logo=kotlin&logoColor=white) |
+| **AI and ML** | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-14463A?style=flat-square&logo=openai&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-14463A?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-14463A?style=flat-square&logo=opencv&logoColor=white) |
+| **MERN and web** | ![MongoDB](https://img.shields.io/badge/MongoDB-14463A?style=flat-square&logo=mongodb&logoColor=white) ![Express](https://img.shields.io/badge/Express-14463A?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-14463A?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-14463A?style=flat-square&logo=nodedotjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-14463A?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14463A?style=flat-square&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-14463A?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-14463A?style=flat-square&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14463A?style=flat-square&logo=postgresql&logoColor=white) |
+| **DevOps and testing** | ![Docker](https://img.shields.io/badge/Docker-14463A?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-14463A?style=flat-square&logo=kubernetes&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-14463A?style=flat-square&logo=ansible&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-14463A?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14463A?style=flat-square&logo=githubactions&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-14463A?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-14463A?style=flat-square&logo=grafana&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-14463A?style=flat-square&logo=nginx&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-14463A?style=flat-square&logo=playwright&logoColor=white) |
+
+## Teaching and writing
+
+**[AI Learning Series](https://mian-basam.github.io/ai-learning-series/):** 20 interactive machine learning lessons for beginners, each with a worked example, Python code and a quiz.
 
 <details>
 <summary><b>Browse all 20 lessons</b></summary>
@@ -65,9 +185,11 @@ A structured, 20-lesson introduction to machine learning, drawing on my years of
 
 </details>
 
-## Tech talks
+**[Tech talks](https://mian-basam.github.io/tech-talks/):** interactive presentations on AI, software delivery and engineering practice.
 
-Interactive presentations on AI, software delivery and engineering practice, with diagrams, exercises and live demonstrations. **[See all talks](https://mian-basam.github.io/tech-talks/)**
+<details>
+<summary><b>Browse all 9 talks</b></summary>
+<br>
 
 <table>
   <tr>
@@ -75,13 +197,6 @@ Interactive presentations on AI, software delivery and engineering practice, wit
     <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/image-processing/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/image-processing.png" alt="Title slide: Image processing, step by step" width="100%"><br><b>Image processing, step by step</b></a><br><sub>45 slides</sub></td>
     <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/machine-learning/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/machine-learning.png" alt="Title slide: Machine learning without the fear" width="100%"><br><b>Machine learning without the fear</b></a><br><sub>23 slides</sub></td>
   </tr>
-</table>
-
-<details>
-<summary><b>More talks</b></summary>
-<br>
-
-<table>
   <tr>
     <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/building-with-llms/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/building-with-llms.png" alt="Title slide: Building real apps with LLMs" width="100%"><br><b>Building real apps with LLMs</b></a><br><sub>23 slides</sub></td>
     <td width="33%" align="center" valign="top"><a href="https://mian-basam.github.io/tech-talks/docker-kubernetes/"><img src="https://mian-basam.github.io/tech-talks/assets/covers/docker-kubernetes.png" alt="Title slide: Docker and Kubernetes" width="100%"><br><b>Docker and Kubernetes</b></a><br><sub>24 slides</sub></td>
@@ -96,151 +211,12 @@ Interactive presentations on AI, software delivery and engineering practice, wit
 
 </details>
 
-## Architecture and performance
+**[Technical blog](https://mian-basam.github.io/):** practical tutorials with [companion code](https://github.com/Mian-Basam/technical-blog-code). Start with:
 
-**ShopOnline: reviewing and fixing a store under load.** I tested the API with 20,000 products, 60,000 reviews and 50,000 orders, then fixed four problems, each in its own pull request.
-
-| | Before | After |
-|---|---|---|
-| Items sold with 100 in stock | 487 | **100** |
-| Post a review, p95 | 252.9 ms | **11.9 ms** |
-| Product list, p95 | 508.7 ms | **38.7 ms** |
-| Product page, p95 | 394.8 ms | **68.5 ms** |
-
-**[Read the case study](https://github.com/Mian-Basam/Ecommerce/blob/main/docs/architecture-review.md)** · [Pull requests](https://github.com/Mian-Basam/Ecommerce/pulls?q=is%3Apr+is%3Amerged) · [Beginner-friendly article](https://mian-basam.github.io/blog/how-i-stopped-an-online-store-from-overselling/)
-
-## Selected projects
-
-AI products and full-stack web applications, with source code.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/Ecommerce">ShopOnline</a></h3>
-      <p>Full-stack store with products, deals, reviews, authentication and a persistent cart.</p>
-      <p><sub>Next.js · React · Express · Node.js · MongoDB</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/interview-guide-generator">Interview Guide Generator</a></h3>
-      <p>Multi-agent system that generates company-specific interview guides, with source-backed research and human review.</p>
-      <p><sub>Next.js · TypeScript · Claude / OpenAI / Gemini</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/ai-image-analyzer-gpt4o">AI Image Analyzer</a></h3>
-      <p>Describes an image, extracts its text or answers questions about it.</p>
-      <p><sub>React · Express · Node.js · GPT-4o</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/mediashelf-cloudinary-file-manager">MediaShelf</a></h3>
-      <p>Self-hosted media manager with signed uploads, instant search and AI background editing.</p>
-      <p><sub>Next.js · TypeScript · Cloudinary</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/ai-deep-research-agent">AI Deep Research Agent</a></h3>
-      <p>Web interface, streaming API and mock server for a recursive research agent that writes sourced reports. Engine based on <a href="https://github.com/dzhng/deep-research">deep-research</a> by David Zhang.</p>
-      <p><sub>Next.js · TypeScript · OpenAI / DeepSeek · Firecrawl</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/launch-readiness-board">Launch Readiness Board</a></h3>
-      <p>Jira-style sprint board with WIP limits, optimistic updates and offline-first sync.</p>
-      <p><sub>React 19 · Vite · TanStack Query</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/Chat-bot-using-openAI">Flask GPT Chatbot</a></h3>
-      <p>Context-aware chatbot with private, saved history for each visitor.</p>
-      <p><sub>Python · Flask · OpenAI · SQLite · Docker</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mian-Basam/digit-recognition-api">Digit Recognition API</a></h3>
-      <p>Trains and compares four classifiers, reaches 98% accuracy on held-out images and serves predictions over HTTP.</p>
-      <p><sub>Python · scikit-learn · FastAPI · pytest</sub></p>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>More projects</b></summary>
-
-### DevOps and infrastructure
-
-| Project | What it does |
-|---|---|
-| **[PayFlow CI/CD Pipeline](https://github.com/Mian-Basam/payflow-devops-pipeline)** | End-to-end pipeline with Trivy scanning, canary deploys and automatic rollback<br><sub>Jenkins · TeamCity · GitHub Actions · Kubernetes</sub> |
-| **[Observability Stack](https://github.com/Mian-Basam/observability-stack)** | Metrics, logs and alerting with chaos endpoints, alert unit tests and runbooks<br><sub>Prometheus · Grafana · Loki · Alertmanager · Zabbix</sub> |
-| **[DevOps Portfolio](https://github.com/Mian-Basam/devops-portfolio)** | Five hands-on DevOps projects, from Linux scripting to CI/CD on Kubernetes, each with one-command install and run<br><sub>Bash · Docker · Ansible · K8s</sub> |
-| **[Docker Three-Tier App](https://github.com/Mian-Basam/docker-three-tier-app)** | Nginx + Flask + PostgreSQL with secrets, healthchecks, scaling, backup/restore and e2e tests<br><sub>Docker Compose · Flask · PostgreSQL</sub> |
-| **[Ansible Infra Provisioning](https://github.com/Mian-Basam/ansible-infra-provisioning)** | Hardened servers, load balancer and zero-downtime rolling updates as code<br><sub>Ansible · Vagrant · Nginx</sub> |
-| **[Linux Ops Toolkit](https://github.com/Mian-Basam/linux-ops-toolkit)** | Production-style Bash tools for health reports, network checks and backups<br><sub>Bash · systemd</sub> |
-
-### Web apps
-
-| Project | What it does |
-|---|---|
-| **[FocusFlow](https://github.com/Mian-Basam/focusflow-react-kanban-task-manager)** | Kanban task manager with drag and drop, instant search and saved tasks<br><sub>React 19 · Vite</sub> |
-| **[Team Workspace Dashboard](https://github.com/Mian-Basam/react-team-workspace-dashboard)** | Project dashboard with Admin, Manager and Member roles<br><sub>React 19 · Context API</sub> |
-
-### Labs and starters
-
-| Project | What it does |
-|---|---|
-| **[OpenCV Image Processing Lab](https://github.com/Mian-Basam/OpenCV-Image-Processing)** | Hands-on computer vision lab with 12 tasks and worked solutions<br><sub>Python · OpenCV · Jupyter</sub> |
-| **[Smart Note Editor](https://github.com/Mian-Basam/smart-note-editor-react)** | Notion-style editor with slash commands and auto-save<br><sub>React 19 · Vite</sub> |
-| **[Interview Quiz Dashboard](https://github.com/Mian-Basam/react-interview-quiz-dashboard)** | Timed React and JavaScript quiz with filters and scoring<br><sub>React 19 · Custom hooks</sub> |
-| **[Zing It](https://github.com/Mian-Basam/zing-it-django-music-playlist)** | Multi-page music playlist app with template inheritance, dynamic routes and Docker<br><sub>Django · Python</sub> |
-| **[Scalable Node.js API](https://github.com/Mian-Basam/scalable-node-express-mongodb-api)** | Layered REST API boilerplate with centralized error handling<br><sub>Express 5 · MongoDB · Mongoose</sub> |
-| **[Express CRUD API](https://github.com/Mian-Basam/express-mongodb-crud-api)** | Beginner-friendly REST API with create, read, update and delete<br><sub>Express 5 · MongoDB · Mongoose</sub> |
-| **[MongoDB Atlas Starter](https://github.com/Mian-Basam/node-express-mongodb-atlas-starter)** | The smallest app that connects Node.js to MongoDB Atlas<br><sub>Node.js · Express · Mongoose</sub> |
-| **[React Components Starter](https://github.com/Mian-Basam/react-vite-jsx-components-starter)** | First steps with JSX, components, props and lists<br><sub>React 19 · Vite</sub> |
-| **[Prompts](https://github.com/Mian-Basam/Prompts)** | LLM prompts for technical blogs and Socratic AI tutors<br><sub>Prompt engineering</sub> |
-
-</details>
-
-## Writing
-
-In-depth, code-first technical tutorials, published on **[my blog](https://mian-basam.github.io/)**, with [companion code](https://github.com/Mian-Basam/technical-blog-code).
-
-**Series:** [Text Classification and Bayesian Networks, Made Simple](https://mian-basam.github.io/series/text-classification-bayesian-networks/), 13 beginner-friendly parts with every number worked out by hand and checked in Python
-
-- [Resume optimization prompts](https://mian-basam.github.io/blog/resume-optimization-prompts/) and [LinkedIn profile optimization prompts](https://mian-basam.github.io/blog/linkedin-profile-optimization-prompts/)
+- [How I Stopped an Online Store From Overselling](https://mian-basam.github.io/blog/how-i-stopped-an-online-store-from-overselling/)
 - [REST API Development With FastAPI](https://mian-basam.github.io/blog/rest-api-development-with-fastapi/)
 - [Building an AI Application Using CrewAI](https://mian-basam.github.io/blog/building-an-ai-application-using-crewai/)
-- [Docker Compose Explained With Practical Examples](https://mian-basam.github.io/blog/docker-compose-explained-with-practical-examples/)
 - [React 19: Understanding Actions and useActionState](https://mian-basam.github.io/blog/react-19-actions-and-useactionstate/)
-- [Building an AI Assistant Using Python and FastAPI](https://mian-basam.github.io/blog/building-an-ai-assistant-with-python-and-fastapi/)
+- [Text Classification and Bayesian Networks, Made Simple](https://mian-basam.github.io/series/text-classification-bayesian-networks/), a 13-part series
 
-## Experience
-
-| Role | Where | When |
-|---|---|---|
-| **Software Engineer and Technical Team Lead** | Educative | 2021–present |
-| **Lecturer and Lab Instructor** | PUCIT, FAST and UMT | 2016–2021 |
-| **Software Engineer** | SolutionInn | 2016–2017 |
-
-**Education:** MS Computer Science, FAST NUCES (2018–2020) · BS Computer Science, PUCIT (2013–2017)
-
-**At Educative**
-
-- Build web platforms, AI content pipelines and internal tools for technical learning
-- Built Playwright checks that replace hours of manual QA
-- Analyze application architecture, find bottlenecks and design improvements
-- Plan sprints, review implementations, trace root causes and clear blockers
-- Mentor engineers, set growth plans and give regular feedback
-
-## Tech stack
-
-| Area | Tools |
-|---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-14463A?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-14463A?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-14463A?style=flat-square&logo=javascript&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-14463A?style=flat-square&logo=gnubash&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-14463A?style=flat-square&logo=kotlin&logoColor=white) |
-| **AI and ML** | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-14463A?style=flat-square&logo=openai&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-14463A?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-14463A?style=flat-square&logo=opencv&logoColor=white) |
-| **MERN and web** | ![MongoDB](https://img.shields.io/badge/MongoDB-14463A?style=flat-square&logo=mongodb&logoColor=white) ![Express](https://img.shields.io/badge/Express-14463A?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-14463A?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-14463A?style=flat-square&logo=nodedotjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-14463A?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14463A?style=flat-square&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-14463A?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-14463A?style=flat-square&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14463A?style=flat-square&logo=postgresql&logoColor=white) |
-| **DevOps and testing** | ![Docker](https://img.shields.io/badge/Docker-14463A?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-14463A?style=flat-square&logo=kubernetes&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-14463A?style=flat-square&logo=ansible&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-14463A?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14463A?style=flat-square&logo=githubactions&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-14463A?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-14463A?style=flat-square&logo=grafana&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-14463A?style=flat-square&logo=nginx&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-14463A?style=flat-square&logo=playwright&logoColor=white) |
-
----
-
-**Available for freelance technical writing:** tutorials, documentation and developer content. [Get in touch](mailto:mbasamahmad@gmail.com)
+Available for freelance technical writing. [Get in touch](mailto:mbasamahmad@gmail.com)
