@@ -140,6 +140,14 @@ Tools I designed and built end to end. Each one runs in the browser, with no ins
       <p><a href="https://mian-basam.github.io/image-text-tool/">Open live tool</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://plot-sketch.vercel.app"><img src="https://raw.githubusercontent.com/Mian-Basam/Mian-Basam/main/assets/plot-studio.jpg" alt="Plot Studio home page with a two-storey house" width="100%"></a>
+      <h3><a href="https://plot-sketch.vercel.app">Plot Studio</a></h3>
+      <p>House planning and construction cost estimates for plots in Pakistan, with 65 ready-made plans, a 3D view and city rates. In English and Urdu.</p>
+      <p><a href="https://plot-sketch.vercel.app">Open live tool</a></p>
+    </td>
+  </tr>
 </table>
 
 ## Experience
